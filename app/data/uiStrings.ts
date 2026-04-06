@@ -23,6 +23,8 @@ export const uiStrings = {
     transactionsNeedAttention: "transactions need attention",
     troubleshoot: "Troubleshoot",
     fix: "Fix",
+    showLess: "Show less",
+    viewMore: "View more",
 
     // Question page
     listenToAnswer: "Listen to answer",
@@ -66,6 +68,8 @@ export const uiStrings = {
     transactionsNeedAttention: "ट्रांजैक्शन्स पर ध्यान देने की जरूरत है",
     troubleshoot: "ट्रबलशूट",
     fix: "फिक्स",
+    showLess: "कम दिखाएं",
+    viewMore: "और देखें",
 
     // Question page
     listenToAnswer: "जवाब सुनें",

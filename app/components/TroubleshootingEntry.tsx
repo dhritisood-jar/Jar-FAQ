@@ -4,6 +4,8 @@ import { useState } from "react";
 import Link from "next/link";
 import BuildIcon from "@mui/icons-material/Build";
 import KeyboardArrowDownIcon from "@mui/icons-material/KeyboardArrowDown";
+import { useLocale } from "./LocaleContext";
+import { uiStrings } from "../data/uiStrings";
 
 const transactions = [
   {
@@ -34,6 +36,8 @@ const transactions = [
 
 export default function TroubleshootingEntry() {
   const [expanded, setExpanded] = useState(false);
+  const { locale } = useLocale();
+  const t = uiStrings[locale];
 
   return (
     <div className="rounded-2xl bg-white border border-red-100 overflow-hidden">
@@ -43,15 +47,15 @@ export default function TroubleshootingEntry() {
         className="w-full flex items-center gap-3 px-5 py-4 text-left"
       >
         <span className="relative flex h-2 w-2 flex-shrink-0">
-          <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-red-400 opacity-75" />
-          <span className="relative inline-flex rounded-full h-2 w-2 bg-red-500" />
+          <span className="animate-ping absolute inline-flex h-full w-full rounded-full opacity-75" style={{ backgroundColor: "#C02D08" }} />
+          <span className="relative inline-flex rounded-full h-2 w-2" style={{ backgroundColor: "#C02D08" }} />
         </span>
         <p className="flex-1 text-sm font-semibold text-gray-800">
-          {transactions.length} transactions need attention
+          {transactions.length} {t.transactionsNeedAttention}
         </p>
-        <span className="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-red-600 text-white text-[11px] font-semibold flex-shrink-0">
+        <span className="inline-flex items-center gap-1 px-3 py-1.5 rounded-full text-white text-[11px] font-semibold flex-shrink-0" style={{ backgroundColor: "#C02D08" }}>
           <BuildIcon sx={{ fontSize: 12 }} />
-          Troubleshoot
+          {t.troubleshoot}
         </span>
         <KeyboardArrowDownIcon
           sx={{ fontSize: 18, color: "#9CA3AF" }}
@@ -81,7 +85,7 @@ export default function TroubleshootingEntry() {
                 className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg border border-gray-200 bg-white text-xs font-medium text-gray-600 hover:border-gray-300 transition-colors flex-shrink-0"
               >
                 <BuildIcon sx={{ fontSize: 12 }} />
-                Fix
+                {t.fix}
               </Link>
             </div>
           ))}

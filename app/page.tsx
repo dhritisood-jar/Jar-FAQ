@@ -27,6 +27,11 @@ function getCatName(catId: string, locale: "en" | "hi", enName: string) {
   return enName;
 }
 
+function getCatSubheading(catId: string, locale: "en" | "hi", enHeader: string) {
+  if (locale === "hi" && categoryHeadersHi[catId]) return categoryHeadersHi[catId].faqPageHeader;
+  return enHeader;
+}
+
 export default function Home() {
   const { locale } = useLocale();
   const t = uiStrings[locale];
@@ -43,7 +48,7 @@ export default function Home() {
         </div>
         <div className="max-w-2xl mx-auto text-center relative z-10">
           <h1 className="text-xl sm:text-2xl font-bold text-gray-900 mb-3">
-            {t.heroTitle} <span style={{ color: "#5F259F" }}>{t.heroHighlight}</span> {t.heroTitleEnd}
+            {t.heroTitle} {t.heroHighlight} {t.heroTitleEnd}
           </h1>
           <SearchBar placeholder={t.searchPlaceholder} />
         </div>
@@ -54,91 +59,103 @@ export default function Home() {
         {/* Trust Section */}
         <TrustSection />
 
-        {/* Help Topics — Mixed Bento */}
+        {/* Help Topics */}
         <section className="-mt-6">
           <h2 className="text-lg font-bold text-gray-900 mb-4">{t.helpTopics}</h2>
-          <div className="grid grid-cols-4 gap-2.5">
-            {/* Row 1: 2-col + 2-col */}
-            {(["upi-id", "payments-savings"] as const).map((id) => {
-              const cat = browseTopics.find((c) => c.id === id)!;
+          <div className="grid grid-cols-5 gap-3">
+            {/* Row 1: UPI ID/VPA (big) + ID Verification (small) */}
+            {(() => {
+              const cat = browseTopics.find((c) => c.id === "upi-id")!;
               const cc = categoryColors[cat.id];
               return (
-                <Link key={cat.id} href={`/category/${cat.id}`} className="group bento-card bento-card-wide col-span-2 glass-card flex items-center justify-center gap-3 px-5 py-4 rounded-2xl transition-all cursor-pointer" style={{ "--cat-bg": cc.bg, "--cat-color": cc.color } as React.CSSProperties}>
+                <Link key={cat.id} href={`/category/${cat.id}`} className="group bento-card bento-card-wide col-span-3 glass-card flex flex-col justify-between p-5 rounded-2xl min-h-[120px] transition-all cursor-pointer" style={{ "--cat-bg": cc.bg, "--cat-color": cc.color } as React.CSSProperties}>
                   <CategoryIcon categoryId={cat.id} />
-                  <p className="text-sm font-semibold text-gray-800">{getCatName(cat.id, locale, cat.faqCategory)}</p>
+                  <p className="text-sm font-semibold text-gray-800 mt-3">{getCatName(cat.id, locale, cat.faqCategory)} &rsaquo;</p>
                 </Link>
               );
-            })}
+            })()}
+            {(() => {
+              const cat = browseTopics.find((c) => c.id === "kyc")!;
+              const cc = categoryColors[cat.id];
+              return (
+                <Link key={cat.id} href={`/category/${cat.id}`} className="group bento-card col-span-2 glass-card flex flex-col justify-between p-5 rounded-2xl min-h-[120px] transition-all cursor-pointer" style={{ "--cat-bg": cc.bg, "--cat-color": cc.color } as React.CSSProperties}>
+                  <CategoryIcon categoryId={cat.id} />
+                  <p className="text-sm font-semibold text-gray-800 mt-3">{getCatName(cat.id, locale, cat.faqCategory)} &rsaquo;</p>
+                </Link>
+              );
+            })()}
 
-            {/* Row 2: 2-col + 1-col + 1-col */}
+            {/* Row 2: Profile (small) + Payments & Statements (big) */}
+            {(() => {
+              const cat = browseTopics.find((c) => c.id === "profile")!;
+              const cc = categoryColors[cat.id];
+              return (
+                <Link key={cat.id} href={`/category/${cat.id}`} className="group bento-card col-span-2 glass-card flex flex-col justify-between p-5 rounded-2xl min-h-[120px] transition-all cursor-pointer" style={{ "--cat-bg": cc.bg, "--cat-color": cc.color } as React.CSSProperties}>
+                  <CategoryIcon categoryId={cat.id} />
+                  <p className="text-sm font-semibold text-gray-800 mt-3">{getCatName(cat.id, locale, cat.faqCategory)} &rsaquo;</p>
+                </Link>
+              );
+            })()}
+            {(() => {
+              const cat = browseTopics.find((c) => c.id === "payments-savings")!;
+              const cc = categoryColors[cat.id];
+              return (
+                <Link key={cat.id} href={`/category/${cat.id}`} className="group bento-card bento-card-wide col-span-3 glass-card flex flex-col justify-between p-5 rounded-2xl min-h-[120px] transition-all cursor-pointer" style={{ "--cat-bg": cc.bg, "--cat-color": cc.color } as React.CSSProperties}>
+                  <CategoryIcon categoryId={cat.id} />
+                  <p className="text-sm font-semibold text-gray-800 mt-3">{getCatName(cat.id, locale, cat.faqCategory)} &rsaquo;</p>
+                </Link>
+              );
+            })()}
+
+            {/* Row 3: Withdrawal (big) + Rewards (small) */}
             {(() => {
               const cat = browseTopics.find((c) => c.id === "withdrawal")!;
               const cc = categoryColors[cat.id];
               return (
-                <Link key={cat.id} href={`/category/${cat.id}`} className="group bento-card bento-card-wide col-span-2 glass-card flex items-center justify-center gap-3 px-5 py-4 rounded-2xl transition-all cursor-pointer" style={{ "--cat-bg": cc.bg, "--cat-color": cc.color } as React.CSSProperties}>
+                <Link key={cat.id} href={`/category/${cat.id}`} className="group bento-card bento-card-wide col-span-3 glass-card flex flex-col justify-between p-5 rounded-2xl min-h-[120px] transition-all cursor-pointer" style={{ "--cat-bg": cc.bg, "--cat-color": cc.color } as React.CSSProperties}>
                   <CategoryIcon categoryId={cat.id} />
-                  <p className="text-sm font-semibold text-gray-800">{getCatName(cat.id, locale, cat.faqCategory)}</p>
+                  <p className="text-sm font-semibold text-gray-800 mt-3">{getCatName(cat.id, locale, cat.faqCategory)} &rsaquo;</p>
                 </Link>
               );
             })()}
-            {(["kyc", "rewards"] as const).map((id) => {
-              const cat = browseTopics.find((c) => c.id === id)!;
+            {(() => {
+              const cat = browseTopics.find((c) => c.id === "rewards")!;
               const cc = categoryColors[cat.id];
               return (
-                <Link key={cat.id} href={`/category/${cat.id}`} className="group bento-card col-span-1 glass-card flex flex-col items-center justify-center py-4 px-2 rounded-2xl text-center transition-all cursor-pointer" style={{ "--cat-bg": cc.bg, "--cat-color": cc.color } as React.CSSProperties}>
+                <Link key={cat.id} href={`/category/${cat.id}`} className="group bento-card col-span-2 glass-card flex flex-col justify-between p-5 rounded-2xl min-h-[120px] transition-all cursor-pointer" style={{ "--cat-bg": cc.bg, "--cat-color": cc.color } as React.CSSProperties}>
                   <CategoryIcon categoryId={cat.id} />
-                  <p className="text-sm font-semibold text-gray-800 leading-tight mt-2">{getCatName(cat.id, locale, cat.faqCategory)}</p>
+                  <p className="text-sm font-semibold text-gray-800 mt-3">{getCatName(cat.id, locale, cat.faqCategory)} &rsaquo;</p>
                 </Link>
               );
-            })}
+            })()}
 
-            {/* Row 3: 1-col + 1-col + 2-col */}
-            {(["profile", "nominee"] as const).map((id) => {
-              const cat = browseTopics.find((c) => c.id === id)!;
-              const cc = categoryColors[cat.id];
-              return (
-                <Link key={cat.id} href={`/category/${cat.id}`} className="group bento-card col-span-1 glass-card flex flex-col items-center justify-center py-4 px-2 rounded-2xl text-center transition-all cursor-pointer" style={{ "--cat-bg": cc.bg, "--cat-color": cc.color } as React.CSSProperties}>
-                  <CategoryIcon categoryId={cat.id} />
-                  <p className="text-sm font-semibold text-gray-800 leading-tight mt-2">{getCatName(cat.id, locale, cat.faqCategory)}</p>
-                </Link>
-              );
-            })}
+            {/* Row 4: Nek Delivery (small) + AutoPay/Subscription (big) */}
+            <Link href="/category/nek/sub/tracking-delivery" className="group bento-card col-span-2 glass-card flex flex-col justify-between p-5 rounded-2xl min-h-[120px] transition-all cursor-pointer" style={{ "--cat-bg": categoryColors["nek-delivery"].bg, "--cat-color": categoryColors["nek-delivery"].color } as React.CSSProperties}>
+              <CategoryIcon categoryId="nek-delivery" />
+              <p className="text-sm font-semibold text-gray-800 mt-3">{t.nekDelivery} &rsaquo;</p>
+            </Link>
             {(() => {
               const cat = browseTopics.find((c) => c.id === "autopay-subscription")!;
               const cc = categoryColors[cat.id];
               return (
-                <Link key={cat.id} href={`/category/${cat.id}`} className="group bento-card bento-card-wide col-span-2 glass-card flex items-center justify-center gap-3 px-5 py-4 rounded-2xl transition-all cursor-pointer" style={{ "--cat-bg": cc.bg, "--cat-color": cc.color } as React.CSSProperties}>
+                <Link key={cat.id} href={`/category/${cat.id}`} className="group bento-card bento-card-wide col-span-3 glass-card flex flex-col justify-between p-5 rounded-2xl min-h-[120px] transition-all cursor-pointer" style={{ "--cat-bg": cc.bg, "--cat-color": cc.color } as React.CSSProperties}>
                   <CategoryIcon categoryId={cat.id} />
-                  <p className="text-sm font-semibold text-gray-800">{getCatName(cat.id, locale, cat.faqCategory)}</p>
+                  <p className="text-sm font-semibold text-gray-800 mt-3">{getCatName(cat.id, locale, cat.faqCategory)} &rsaquo;</p>
                 </Link>
               );
             })()}
 
-            {/* Row 4: 2-col + 1-col + 1-col */}
-            {(() => {
-              const cat = browseTopics.find((c) => c.id === "refer-earn")!;
-              const cc = categoryColors[cat.id];
-              return (
-                <Link key={cat.id} href={`/category/${cat.id}`} className="group bento-card bento-card-wide col-span-2 glass-card flex items-center justify-center gap-3 px-5 py-4 rounded-2xl transition-all cursor-pointer" style={{ "--cat-bg": cc.bg, "--cat-color": cc.color } as React.CSSProperties}>
-                  <CategoryIcon categoryId={cat.id} />
-                  <p className="text-sm font-semibold text-gray-800">{getCatName(cat.id, locale, cat.faqCategory)}</p>
-                </Link>
-              );
-            })()}
-            <Link href="/category/nek/sub/tracking-delivery" className="group bento-card col-span-1 glass-card flex flex-col items-center justify-center py-4 px-2 rounded-2xl text-center transition-all cursor-pointer" style={{ "--cat-bg": categoryColors["nek-delivery"].bg, "--cat-color": categoryColors["nek-delivery"].color } as React.CSSProperties}>
-              <CategoryIcon categoryId="nek-delivery" />
-              <p className="text-sm font-semibold text-gray-800 leading-tight mt-2">{t.nekDelivery}</p>
-            </Link>
-            <Link href="/category/report-fraud" className="group bento-card col-span-1 glass-card flex flex-col items-center justify-center py-4 px-2 rounded-2xl text-center transition-all cursor-pointer" style={{ "--cat-bg": categoryColors["report-fraud"].bg, "--cat-color": categoryColors["report-fraud"].color } as React.CSSProperties}>
-              <CategoryIcon categoryId="report-fraud" />
-              <p className="text-sm font-semibold text-gray-800 leading-tight mt-2">{t.reportFraud}</p>
-            </Link>
-
-            {/* UPI Help — external link, full width */}
-            <a href="https://www.upihelp.npci.org.in/" target="_blank" rel="noopener noreferrer" className="group bento-card col-span-4 glass-card flex items-center justify-center gap-2.5 py-3 rounded-2xl transition-all cursor-pointer" style={{ "--cat-bg": categoryColors["upi-help"].bg, "--cat-color": categoryColors["upi-help"].color } as React.CSSProperties}>
+            {/* UPI Help — thin full width */}
+            <a href="https://www.upihelp.npci.org.in/" target="_blank" rel="noopener noreferrer" className="group bento-card col-span-5 glass-card flex items-center justify-center gap-2.5 py-3 rounded-2xl transition-all cursor-pointer" style={{ "--cat-bg": categoryColors["upi-help"].bg, "--cat-color": categoryColors["upi-help"].color } as React.CSSProperties}>
               <CategoryIcon categoryId="upi-help" />
-              <p className="text-xs font-semibold text-gray-700">{t.upiHelpLabel}</p>
+              <p className="text-sm font-semibold text-gray-800">{t.upiHelpLabel}</p>
             </a>
+
+            {/* Report Fraud — thin full width */}
+            <Link href="/category/report-fraud" className="group bento-card col-span-5 glass-card flex items-center justify-center gap-3 py-3 rounded-2xl transition-all cursor-pointer" style={{ "--cat-bg": categoryColors["report-fraud"].bg, "--cat-color": categoryColors["report-fraud"].color } as React.CSSProperties}>
+              <CategoryIcon categoryId="report-fraud" />
+              <p className="text-sm font-semibold text-gray-800">{t.reportFraud}</p>
+            </Link>
           </div>
         </section>
 
@@ -158,7 +175,7 @@ export default function Home() {
                 href={`/category/${cat.id}`}
                 className="group glass-card flex flex-col items-center p-5 rounded-2xl text-center transition-all cursor-pointer"
               >
-                <div className="mb-3"><CategoryIcon categoryId={cat.id} /></div>
+                <div className="mb-3"><CategoryIcon categoryId={cat.id} noBg /></div>
                 <p className="text-sm font-semibold text-gray-800 leading-tight">{getCatName(cat.id, locale, cat.faqCategory)}</p>
               </Link>
             ))}

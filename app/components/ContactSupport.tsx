@@ -2,8 +2,13 @@
 
 import ChatBubbleOutlineIcon from "@mui/icons-material/ChatBubbleOutline";
 import PhoneInTalkIcon from "@mui/icons-material/PhoneInTalk";
+import { useLocale } from "./LocaleContext";
+import { uiStrings } from "../data/uiStrings";
 
 export default function ContactSupport() {
+  const { locale } = useLocale();
+  const t = uiStrings[locale];
+
   return (
     <div className="grid grid-cols-2 gap-2.5">
       <a
@@ -15,7 +20,7 @@ export default function ContactSupport() {
         <div className="w-9 h-9 rounded-xl flex items-center justify-center flex-shrink-0 bg-violet-100">
           <ChatBubbleOutlineIcon sx={{ fontSize: 18, color: "#7C3AED" }} />
         </div>
-        <p className="text-xs font-semibold text-gray-800">Chat with Support</p>
+        <p className="text-xs font-semibold text-gray-800">{t.chatWithSupport}</p>
       </a>
       <a
         href="https://www.myjar.app/"
@@ -26,7 +31,7 @@ export default function ContactSupport() {
         <div className="w-9 h-9 rounded-xl flex items-center justify-center flex-shrink-0 bg-violet-50">
           <PhoneInTalkIcon sx={{ fontSize: 18, color: "#7C3AED" }} />
         </div>
-        <p className="text-xs font-semibold text-gray-800">Talk to Support</p>
+        <p className="text-xs font-semibold text-gray-800">{t.talkToSupport}</p>
       </a>
     </div>
   );
