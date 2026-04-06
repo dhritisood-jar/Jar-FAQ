@@ -62,13 +62,13 @@ export default function Home() {
         {/* Help Topics */}
         <section className="-mt-6">
           <h2 className="text-lg font-bold text-gray-900 mb-4">{t.helpTopics}</h2>
-          <div className="grid grid-cols-5 gap-3">
+          <div className="grid grid-cols-2 sm:grid-cols-5 gap-3">
             {/* Row 1: UPI ID/VPA (big) + ID Verification (small) */}
             {(() => {
               const cat = browseTopics.find((c) => c.id === "upi-id")!;
               const cc = categoryColors[cat.id];
               return (
-                <Link key={cat.id} href={`/category/${cat.id}`} className="group bento-card bento-card-wide col-span-3 glass-card flex flex-col justify-between p-5 rounded-2xl min-h-[120px] transition-all cursor-pointer" style={{ "--cat-bg": cc.bg, "--cat-color": cc.color } as React.CSSProperties}>
+                <Link key={cat.id} href={`/category/${cat.id}`} className="group bento-card bento-card-wide col-span-1 sm:col-span-3 glass-card flex flex-col justify-between p-5 rounded-2xl min-h-[120px] transition-all cursor-pointer" style={{ "--cat-bg": cc.bg, "--cat-color": cc.color } as React.CSSProperties}>
                   <CategoryIcon categoryId={cat.id} />
                   <p className="text-sm font-semibold text-gray-800 mt-3">{getCatName(cat.id, locale, cat.faqCategory)} &rsaquo;</p>
                 </Link>
@@ -78,7 +78,7 @@ export default function Home() {
               const cat = browseTopics.find((c) => c.id === "kyc")!;
               const cc = categoryColors[cat.id];
               return (
-                <Link key={cat.id} href={`/category/${cat.id}`} className="group bento-card col-span-2 glass-card flex flex-col justify-between p-5 rounded-2xl min-h-[120px] transition-all cursor-pointer" style={{ "--cat-bg": cc.bg, "--cat-color": cc.color } as React.CSSProperties}>
+                <Link key={cat.id} href={`/category/${cat.id}`} className="group bento-card col-span-1 sm:col-span-2 glass-card flex flex-col justify-between p-5 rounded-2xl min-h-[120px] transition-all cursor-pointer" style={{ "--cat-bg": cc.bg, "--cat-color": cc.color } as React.CSSProperties}>
                   <CategoryIcon categoryId={cat.id} />
                   <p className="text-sm font-semibold text-gray-800 mt-3">{getCatName(cat.id, locale, cat.faqCategory)} &rsaquo;</p>
                 </Link>
@@ -90,7 +90,7 @@ export default function Home() {
               const cat = browseTopics.find((c) => c.id === "profile")!;
               const cc = categoryColors[cat.id];
               return (
-                <Link key={cat.id} href={`/category/${cat.id}`} className="group bento-card col-span-2 glass-card flex flex-col justify-between p-5 rounded-2xl min-h-[120px] transition-all cursor-pointer" style={{ "--cat-bg": cc.bg, "--cat-color": cc.color } as React.CSSProperties}>
+                <Link key={cat.id} href={`/category/${cat.id}`} className="group bento-card col-span-1 sm:col-span-2 glass-card flex flex-col justify-between p-5 rounded-2xl min-h-[120px] transition-all cursor-pointer" style={{ "--cat-bg": cc.bg, "--cat-color": cc.color } as React.CSSProperties}>
                   <CategoryIcon categoryId={cat.id} />
                   <p className="text-sm font-semibold text-gray-800 mt-3">{getCatName(cat.id, locale, cat.faqCategory)} &rsaquo;</p>
                 </Link>
@@ -100,7 +100,7 @@ export default function Home() {
               const cat = browseTopics.find((c) => c.id === "payments-savings")!;
               const cc = categoryColors[cat.id];
               return (
-                <Link key={cat.id} href={`/category/${cat.id}`} className="group bento-card bento-card-wide col-span-3 glass-card flex flex-col justify-between p-5 rounded-2xl min-h-[120px] transition-all cursor-pointer" style={{ "--cat-bg": cc.bg, "--cat-color": cc.color } as React.CSSProperties}>
+                <Link key={cat.id} href={`/category/${cat.id}`} className="group bento-card bento-card-wide col-span-1 sm:col-span-3 glass-card flex flex-col justify-between p-5 rounded-2xl min-h-[120px] transition-all cursor-pointer" style={{ "--cat-bg": cc.bg, "--cat-color": cc.color } as React.CSSProperties}>
                   <CategoryIcon categoryId={cat.id} />
                   <p className="text-sm font-semibold text-gray-800 mt-3">{getCatName(cat.id, locale, cat.faqCategory)} &rsaquo;</p>
                 </Link>
@@ -112,7 +112,7 @@ export default function Home() {
               const cat = browseTopics.find((c) => c.id === "withdrawal")!;
               const cc = categoryColors[cat.id];
               return (
-                <Link key={cat.id} href={`/category/${cat.id}`} className="group bento-card bento-card-wide col-span-3 glass-card flex flex-col justify-between p-5 rounded-2xl min-h-[120px] transition-all cursor-pointer" style={{ "--cat-bg": cc.bg, "--cat-color": cc.color } as React.CSSProperties}>
+                <Link key={cat.id} href={`/category/${cat.id}`} className="group bento-card bento-card-wide col-span-1 sm:col-span-3 glass-card flex flex-col justify-between p-5 rounded-2xl min-h-[120px] transition-all cursor-pointer" style={{ "--cat-bg": cc.bg, "--cat-color": cc.color } as React.CSSProperties}>
                   <CategoryIcon categoryId={cat.id} />
                   <p className="text-sm font-semibold text-gray-800 mt-3">{getCatName(cat.id, locale, cat.faqCategory)} &rsaquo;</p>
                 </Link>
@@ -122,7 +122,7 @@ export default function Home() {
               const cat = browseTopics.find((c) => c.id === "rewards")!;
               const cc = categoryColors[cat.id];
               return (
-                <Link key={cat.id} href={`/category/${cat.id}`} className="group bento-card col-span-2 glass-card flex flex-col justify-between p-5 rounded-2xl min-h-[120px] transition-all cursor-pointer" style={{ "--cat-bg": cc.bg, "--cat-color": cc.color } as React.CSSProperties}>
+                <Link key={cat.id} href={`/category/${cat.id}`} className="group bento-card col-span-1 sm:col-span-2 glass-card flex flex-col justify-between p-5 rounded-2xl min-h-[120px] transition-all cursor-pointer" style={{ "--cat-bg": cc.bg, "--cat-color": cc.color } as React.CSSProperties}>
                   <CategoryIcon categoryId={cat.id} />
                   <p className="text-sm font-semibold text-gray-800 mt-3">{getCatName(cat.id, locale, cat.faqCategory)} &rsaquo;</p>
                 </Link>
@@ -130,7 +130,7 @@ export default function Home() {
             })()}
 
             {/* Row 4: Nek Delivery (small) + AutoPay/Subscription (big) */}
-            <Link href="/category/nek/sub/tracking-delivery" className="group bento-card col-span-2 glass-card flex flex-col justify-between p-5 rounded-2xl min-h-[120px] transition-all cursor-pointer" style={{ "--cat-bg": categoryColors["nek-delivery"].bg, "--cat-color": categoryColors["nek-delivery"].color } as React.CSSProperties}>
+            <Link href="/category/nek/sub/tracking-delivery" className="group bento-card col-span-1 sm:col-span-2 glass-card flex flex-col justify-between p-5 rounded-2xl min-h-[120px] transition-all cursor-pointer" style={{ "--cat-bg": categoryColors["nek-delivery"].bg, "--cat-color": categoryColors["nek-delivery"].color } as React.CSSProperties}>
               <CategoryIcon categoryId="nek-delivery" />
               <p className="text-sm font-semibold text-gray-800 mt-3">{t.nekDelivery} &rsaquo;</p>
             </Link>
@@ -138,7 +138,7 @@ export default function Home() {
               const cat = browseTopics.find((c) => c.id === "autopay-subscription")!;
               const cc = categoryColors[cat.id];
               return (
-                <Link key={cat.id} href={`/category/${cat.id}`} className="group bento-card bento-card-wide col-span-3 glass-card flex flex-col justify-between p-5 rounded-2xl min-h-[120px] transition-all cursor-pointer" style={{ "--cat-bg": cc.bg, "--cat-color": cc.color } as React.CSSProperties}>
+                <Link key={cat.id} href={`/category/${cat.id}`} className="group bento-card bento-card-wide col-span-1 sm:col-span-3 glass-card flex flex-col justify-between p-5 rounded-2xl min-h-[120px] transition-all cursor-pointer" style={{ "--cat-bg": cc.bg, "--cat-color": cc.color } as React.CSSProperties}>
                   <CategoryIcon categoryId={cat.id} />
                   <p className="text-sm font-semibold text-gray-800 mt-3">{getCatName(cat.id, locale, cat.faqCategory)} &rsaquo;</p>
                 </Link>
@@ -146,13 +146,13 @@ export default function Home() {
             })()}
 
             {/* UPI Help — thin full width */}
-            <a href="https://www.upihelp.npci.org.in/" target="_blank" rel="noopener noreferrer" className="group bento-card col-span-5 glass-card flex items-center justify-center gap-2.5 py-3 rounded-2xl transition-all cursor-pointer" style={{ "--cat-bg": categoryColors["upi-help"].bg, "--cat-color": categoryColors["upi-help"].color } as React.CSSProperties}>
+            <a href="https://www.upihelp.npci.org.in/" target="_blank" rel="noopener noreferrer" className="group bento-card col-span-2 sm:col-span-5 glass-card flex items-center justify-center gap-2.5 py-3 rounded-2xl transition-all cursor-pointer" style={{ "--cat-bg": categoryColors["upi-help"].bg, "--cat-color": categoryColors["upi-help"].color } as React.CSSProperties}>
               <CategoryIcon categoryId="upi-help" />
               <p className="text-sm font-semibold text-gray-800">{t.upiHelpLabel}</p>
             </a>
 
             {/* Report Fraud — thin full width */}
-            <Link href="/category/report-fraud" className="group bento-card col-span-5 glass-card flex items-center justify-center gap-3 py-3 rounded-2xl transition-all cursor-pointer" style={{ "--cat-bg": categoryColors["report-fraud"].bg, "--cat-color": categoryColors["report-fraud"].color } as React.CSSProperties}>
+            <Link href="/category/report-fraud" className="group bento-card col-span-2 sm:col-span-5 glass-card flex items-center justify-center gap-3 py-3 rounded-2xl transition-all cursor-pointer" style={{ "--cat-bg": categoryColors["report-fraud"].bg, "--cat-color": categoryColors["report-fraud"].color } as React.CSSProperties}>
               <CategoryIcon categoryId="report-fraud" />
               <p className="text-sm font-semibold text-gray-800">{t.reportFraud}</p>
             </Link>
