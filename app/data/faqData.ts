@@ -2147,27 +2147,27 @@ export const faqData: FAQCategory[] = [
   },
   {
     id: "jar-pay",
-    faqCategory: "Jar Pay",
-    faqPageHeader: "Jar Pay",
+    faqCategory: "Jar UPI",
+    faqPageHeader: "Jar UPI",
     icon: "💸",
     subcategories: [
       {
         id: "about-jar-pay",
-        name: "About Jar Pay",
+        name: "About Jar UPI",
         questions: [
           {
             id: "what-is-jar-pay",
-            question: "What is Jar Pay?",
+            question: "What is Jar UPI?",
             answer:
-              "Jar Pay is a digital payment method used to transfer money instantly from one bank account to any bank account. It is developed by NPCI (National Payments Corporation of India) and is RBI-regulated.",
+              "Jar UPI is a digital payment method used to transfer money instantly from one bank account to any bank account. It is developed by NPCI (National Payments Corporation of India) and is RBI-regulated.",
             supportActionable: "Solved by FAQ",
             faqContent: "Video",
           },
           {
             id: "how-use-jar-pay",
-            question: "How can I use Jar Pay?",
+            question: "How can I use Jar UPI?",
             answer:
-              "To use Jar Pay UPI:\n\n1. Use Your Registered Mobile Number – Ensure the mobile number linked to your Jar app is active.\n2. Link Your Bank Account – Connect your bank account seamlessly to enable transactions.\n3. Create Your UPI ID – Set up your UPI ID and experience fast, safe, and secure money transfers.",
+              "To use Jar UPI UPI:\n\n1. Use Your Registered Mobile Number – Ensure the mobile number linked to your Jar app is active.\n2. Link Your Bank Account – Connect your bank account seamlessly to enable transactions.\n3. Create Your UPI ID – Set up your UPI ID and experience fast, safe, and secure money transfers.",
             supportActionable: "Solved by FAQ",
             faqContent: "Text Suffices",
           },
@@ -2175,7 +2175,7 @@ export const faqData: FAQCategory[] = [
             id: "jar-pay-instant-transfer",
             question: "Can I transfer money instantly using JarPay?",
             answer:
-              "Yes, you can transfer money instantly using Jar Pay.",
+              "Yes, you can transfer money instantly using Jar UPI.",
             supportActionable: "Solved by FAQ",
             faqContent: "Text Suffices",
           },
@@ -2191,7 +2191,7 @@ export const faqData: FAQCategory[] = [
             id: "jar-pay-safe",
             question: "Is JarPay safe?",
             answer:
-              "Yes, Jar Pay UPI keeps your information safe always. It is NPCI-approved, so it is trustworthy and safe.",
+              "Yes, Jar UPI UPI keeps your information safe always. It is NPCI-approved, so it is trustworthy and safe.",
             supportActionable: "Solved by FAQ",
             faqContent: "Text Suffices",
           },
@@ -2205,7 +2205,7 @@ export const faqData: FAQCategory[] = [
             id: "what-is-upi-pin",
             question: "What is an UPI PIN?",
             answer:
-              "UPI PIN (UPI Personal Identification Number) is a 4-6 digit code you set up when you first created Jar Pay account. You have to enter this UPI PIN to confirm all your bank transactions.",
+              "UPI PIN (UPI Personal Identification Number) is a 4-6 digit code you set up when you first created Jar UPI account. You have to enter this UPI PIN to confirm all your bank transactions.",
             supportActionable: "Solved by FAQ",
             faqContent: "Text Suffices",
           },
@@ -2231,7 +2231,7 @@ export const faqData: FAQCategory[] = [
             id: "pay-online-merchant",
             question: "How do I pay an online merchant through UPI?",
             answer:
-              "When you shop online, you can pay through UPI when you see UPI as a payment option. On clicking that, you will need to enter your Payment Address (eg - xyz@upi). Once entered, you will receive a collect request on your Jar Pay app. Enter your UPI PIN here and your payment will be complete.",
+              "When you shop online, you can pay through UPI when you see UPI as a payment option. On clicking that, you will need to enter your Payment Address (eg - xyz@upi). Once entered, you will receive a collect request on your Jar UPI app. Enter your UPI PIN here and your payment will be complete.",
             supportActionable: "Solved by FAQ",
             faqContent: "Text Suffices",
           },
@@ -2271,7 +2271,7 @@ export const faqData: FAQCategory[] = [
             id: "view-upi-history",
             question: "How can I view my transaction history?",
             answer:
-              "To view your transaction history,\n\n1. Go to Transactions tab\n2. Click Jar Pay\n3. Click Statement",
+              "To view your transaction history,\n\n1. Go to Transactions tab\n2. Click Jar UPI\n3. Click Statement",
             supportActionable: "Solved by FAQ",
             faqContent: "Text Suffices",
           },
@@ -2874,7 +2874,7 @@ export const helpVideos = [
   },
   {
     id: "v6",
-    title: "Jar Pay - Send & Receive Money",
+    title: "Jar UPI - Send & Receive Money",
     thumbnail: "🎬",
     url: "https://wiki.myjar.app/hi/help-videos/",
   },

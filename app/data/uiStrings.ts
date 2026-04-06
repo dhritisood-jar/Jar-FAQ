@@ -109,7 +109,7 @@ export const categoryHeadersHi: Record<string, { faqCategory: string; faqPageHea
   profile:                { faqCategory: "प्रोफाइल", faqPageHeader: "प्रोफाइल डिटेल्स" },
   nominee:                { faqCategory: "नॉमिनी", faqPageHeader: "नॉमिनी एडिशन" },
   loans:                  { faqCategory: "लोन्स", faqPageHeader: "लोन्स रिलेटेड" },
-  "jar-pay":              { faqCategory: "जार पे", faqPageHeader: "जार पे" },
+  "jar-pay":              { faqCategory: "जार UPI", faqPageHeader: "जार UPI" },
   nek:                    { faqCategory: "Nek", faqPageHeader: "Nek" },
   "report-fraud":         { faqCategory: "फ्रॉड रिपोर्ट करें", faqPageHeader: "फ्रॉड रिपोर्ट करें" },
   offers:                 { faqCategory: "ऑफर्स", faqPageHeader: "ऑफर डिटेल्स" },
@@ -187,7 +187,7 @@ export const subcategoryNamesHi: Record<string, string> = {
   // Loans
   "loans-general": "लोन्स",
 
-  // Jar Pay
+  // Jar UPI
   "about-jar-pay": "जार पे के बारे में",
   "about-upi": "यूपीआई के बारे में",
   "upi-transactions": "ट्रांजैक्शन्स",
