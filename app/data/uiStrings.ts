@@ -112,6 +112,7 @@ export const categoryHeadersHi: Record<string, { faqCategory: string; faqPageHea
   "jar-pay":              { faqCategory: "जार पे", faqPageHeader: "जार पे" },
   nek:                    { faqCategory: "Nek", faqPageHeader: "Nek" },
   "report-fraud":         { faqCategory: "फ्रॉड रिपोर्ट करें", faqPageHeader: "फ्रॉड रिपोर्ट करें" },
+  offers:                 { faqCategory: "ऑफर्स", faqPageHeader: "ऑफर डिटेल्स" },
 };
 
 // Subcategory names
@@ -198,4 +199,11 @@ export const subcategoryNamesHi: Record<string, string> = {
 
   // Report Fraud
   "fraud-reporting": "फ्रॉड रिपोर्टिंग",
+
+  // Offers
+  "offer-policy-rules": "ऑफर पॉलिसी और नियम",
+  "5gm-gold-coin-offer": "5 ग्राम गोल्ड कॉइन ऑफर",
+  "amazon-gift-card-offer": "अमेज़न गिफ्ट कार्ड ऑफर",
+  "buy-1-get-1": "बाय 1 गेट 1",
+  "special-gold-price": "स्पेशल गोल्ड प्राइस",
 };

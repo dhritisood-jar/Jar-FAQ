@@ -2726,6 +2726,84 @@ export const faqData: FAQCategory[] = [
       },
     ],
   },
+  {
+    id: "offers",
+    faqCategory: "Offers",
+    faqPageHeader: "Offer Details",
+    icon: "🎁",
+    subcategories: [
+      {
+        id: "offer-policy-rules",
+        name: "Offer Policy and Rules",
+        questions: [
+          {
+            id: "offer-policy-details",
+            question: "What are the Offer Policy and Rules?",
+            answer:
+              "- The offers are open to all users of the Jar app who have a registered mobile number and have completed their KYC verification.\n- The offers are available only for a limited period as specified by Jar or until further notice.\n- Transactions made before or after the offer period will not qualify for the offers.\n- Jar reserves the right to withdraw or modify the offers at any time without prior notice.\n- In case of any disputes regarding the offers, Jar reserves the right to withhold or reverse the offer.\n- Jar reserves the right to disqualify any user from the offers if any fraudulent or suspicious activity is detected in their account.\n- Jar shall not be liable for any loss, delay, or failure in the processing of the offer that occurs due to technical, system, or connectivity issues.\n- In the event of any dispute regarding the offers, Jar's decision will be final and binding.\n- Jar reserves the right to modify, suspend, or terminate the offers at any time without notice.\n- In case of any changes to these terms, the revised terms will be made available in the Jar app. Continued participation in the offer after changes implies acceptance of the modified terms.\n- These terms and conditions are governed by and construed in accordance with the laws of India.\n- Any disputes arising from this offer shall be subject to the exclusive jurisdiction of the courts in Bengaluru, Karnataka.\n\n*Jar reserves the right to modify or cancel entries in the competition.*",
+            supportActionable: "Solved by FAQ",
+            faqContent: "Text Suffices",
+          },
+        ],
+      },
+      {
+        id: "5gm-gold-coin-offer",
+        name: "5 gm Gold Coin Offer",
+        questions: [
+          {
+            id: "5gm-gold-coin-details",
+            question: "What is the 5 gm Gold Coin Offer?",
+            answer:
+              "- A few lucky winners on the Jar app will get a chance to win a **5 gm Gold Coin**.\n- Users must save one-time in gold (i.e., without using any autopay setup) to qualify for the Gold coin offer.\n- Lucky winners will be decided randomly among the users who make a one-time purchase of digital gold on the Jar app (i.e. Save one-time, not via Autopay set-up).\n- Eligibility to enter the offer is subject to a minimum one-time savings transaction amount, as notified in the offer details.\n- Jar reserves the right to set maximum weight gold coin per user or per transaction, which will be mentioned in the offer details.\n- The winning users will be notified about winning the Gold Coin within **7 days** of completing the one-time savings transaction, subject to successful validation of the transaction.\n- All aforementioned terms and conditions shall be applicable as per our **Terms of Use** and **Privacy Policy**.",
+            supportActionable: "Solved by FAQ",
+            faqContent: "Text Suffices",
+          },
+        ],
+      },
+      {
+        id: "amazon-gift-card-offer",
+        name: "Amazon Gift Card Offer",
+        questions: [
+          {
+            id: "amazon-gift-card-details",
+            question: "What is the Amazon Gift Card Offer?",
+            answer:
+              "- A few lucky winners on the Jar app will get a chance to win **One Amazon Gift Card** worth up to **₹5,000**.\n- Users must save one-time in gold (i.e., without using any autopay setup) to qualify for the Amazon gift card offer.\n- Lucky winners will be decided randomly among the users who make a one-time saving of digital gold on the Jar app (i.e. Save one-time, not via Autopay set-up).\n- Eligibility to enter the offer is subject to a minimum one-time savings transaction amount, as notified in the offer details.\n- Jar reserves the right to set maximum gift card limits per user or per transaction, which will be mentioned in the offer details.\n- Amazon gift card will be granted to the winning user within **72 hours** of completing the one-time savings transaction, subject to successful validation of the transaction.\n- All aforementioned terms and conditions shall be applicable as per our **Terms of Use** and **Privacy Policy**.",
+            supportActionable: "Solved by FAQ",
+            faqContent: "Text Suffices",
+          },
+        ],
+      },
+      {
+        id: "buy-1-get-1",
+        name: "Buy 1 Get 1",
+        questions: [
+          {
+            id: "buy-1-get-1-details",
+            question: "What is the Buy 1 Get 1 Offer?",
+            answer:
+              "- A few lucky winners on the Jar app will get a chance to win a **1g Gold Coin** on savings of 1g or more worth of gold.\n- Users must save one-time in gold (i.e., without using any autopay setup) to qualify for the Buy 1 and Get 1 offer.\n- Lucky winners will be decided randomly among the users who make a one-time purchase of digital gold on the Jar app (i.e. Save one-time, not via Autopay set-up).\n- Eligibility to enter the offer is subject to a minimum one-time savings transaction amount, as notified in the offer details.\n- Jar reserves the right to set maximum weight gold coin per user or per transaction, which will be mentioned in the offer details.\n- The winning user will be notified about winning the Buy 1 Get 1 offer within **7 days** of completing the one-time savings transaction, subject to successful validation of the transaction.\n- All aforementioned terms and conditions shall be applicable as per our **Terms of Use** and **Privacy Policy**.",
+            supportActionable: "Solved by FAQ",
+            faqContent: "Text Suffices",
+          },
+        ],
+      },
+      {
+        id: "special-gold-price",
+        name: "Special Gold Price",
+        questions: [
+          {
+            id: "special-gold-price-details",
+            question: "What is the Special Gold Price Offer?",
+            answer:
+              "- A few lucky users on the Jar app will get a chance to save in gold at a **lower price**!\n- Users must save one-time in gold (i.e., without using any autopay setup) to qualify for the special gold price offer.\n- Lucky winners will be decided randomly among the users who make a one-time saving of digital gold on the Jar app (i.e. Save one-time, not via Autopay set-up).\n- All aforementioned terms and conditions shall be applicable as per our **Terms of Use** and **Privacy Policy**.",
+            supportActionable: "Solved by FAQ",
+            faqContent: "Text Suffices",
+          },
+        ],
+      },
+    ],
+  },
 ];
 
 // Top FAQ entries

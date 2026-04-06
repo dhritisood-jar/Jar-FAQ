@@ -17,4 +17,5 @@ export const categoryColors: Record<string, { color: string; bg: string }> = {
   "report-fraud":         { color: "#7C3AED", bg: "#F3F0FF" },
   "nek-delivery":         { color: "#EA580C", bg: "#FFF7ED" },
   "upi-help":             { color: "#0284C7", bg: "#F0F9FF" },
+  offers:                 { color: "#D97706", bg: "#FFFBEB" },
 };

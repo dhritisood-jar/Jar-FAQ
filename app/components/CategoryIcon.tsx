@@ -12,6 +12,7 @@ import PersonOutlinedIcon from "@mui/icons-material/PersonOutlined";
 import GroupOutlinedIcon from "@mui/icons-material/GroupOutlined";
 import DescriptionOutlinedIcon from "@mui/icons-material/DescriptionOutlined";
 import ReportProblemOutlinedIcon from "@mui/icons-material/ReportProblemOutlined";
+import LocalOfferOutlinedIcon from "@mui/icons-material/LocalOfferOutlined";
 import LocalShippingOutlinedIcon from "@mui/icons-material/LocalShippingOutlined";
 import SupportAgentOutlinedIcon from "@mui/icons-material/SupportAgentOutlined";
 import { categoryColors } from "./categoryColors";
@@ -159,6 +160,7 @@ const iconMap: Record<string, React.ReactNode> = {
     </svg>
   ),
   "report-fraud":         <ReportProblemOutlinedIcon sx={{ fontSize: s }} />,
+  offers:                 <LocalOfferOutlinedIcon sx={{ fontSize: s }} />,
   "nek-delivery":         <LocalShippingOutlinedIcon sx={{ fontSize: s }} />,
   "upi-help":             <SupportAgentOutlinedIcon sx={{ fontSize: s }} />,
 };

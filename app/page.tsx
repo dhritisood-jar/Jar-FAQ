@@ -145,17 +145,23 @@ export default function Home() {
               );
             })()}
 
-            {/* UPI Help — thin full width */}
-            <a href="https://www.upihelp.npci.org.in/" target="_blank" rel="noopener noreferrer" className="group bento-card col-span-5 glass-card flex items-center justify-center gap-2.5 py-3 rounded-2xl transition-all cursor-pointer" style={{ "--cat-bg": categoryColors["upi-help"].bg, "--cat-color": categoryColors["upi-help"].color } as React.CSSProperties}>
-              <CategoryIcon categoryId="upi-help" />
-              <p className="text-sm font-semibold text-gray-800">{t.upiHelpLabel}</p>
-            </a>
+            {/* Offers + Report Fraud — same line, equal size */}
+            <div className="col-span-5 grid grid-cols-2 gap-2 sm:gap-3">
+              <Link href="/category/offers" className="group bento-card glass-card flex items-center gap-3 px-5 py-3 rounded-2xl transition-all cursor-pointer" style={{ "--cat-bg": categoryColors["offers"].bg, "--cat-color": categoryColors["offers"].color } as React.CSSProperties}>
+                <CategoryIcon categoryId="offers" />
+                <p className="text-sm font-semibold text-gray-800">{locale === "hi" ? "ऑफर्स" : "Offers"} &rsaquo;</p>
+              </Link>
+              <Link href="/category/report-fraud" className="group bento-card glass-card flex items-center gap-3 px-5 py-3 rounded-2xl transition-all cursor-pointer" style={{ "--cat-bg": categoryColors["report-fraud"].bg, "--cat-color": categoryColors["report-fraud"].color } as React.CSSProperties}>
+                <CategoryIcon categoryId="report-fraud" />
+                <p className="text-sm font-semibold text-gray-800">{t.reportFraud} &rsaquo;</p>
+              </Link>
+            </div>
 
-            {/* Report Fraud — thin full width */}
-            <Link href="/category/report-fraud" className="group bento-card col-span-5 glass-card flex items-center justify-center gap-3 py-3 rounded-2xl transition-all cursor-pointer" style={{ "--cat-bg": categoryColors["report-fraud"].bg, "--cat-color": categoryColors["report-fraud"].color } as React.CSSProperties}>
-              <CategoryIcon categoryId="report-fraud" />
-              <p className="text-sm font-semibold text-gray-800">{t.reportFraud}</p>
-            </Link>
+            {/* UPI Help — thin full width */}
+            <a href="https://www.upihelp.npci.org.in/" target="_blank" rel="noopener noreferrer" className="group bento-card col-span-5 glass-card flex items-center gap-2.5 px-5 py-3 rounded-2xl transition-all cursor-pointer" style={{ "--cat-bg": categoryColors["upi-help"].bg, "--cat-color": categoryColors["upi-help"].color } as React.CSSProperties}>
+              <CategoryIcon categoryId="upi-help" />
+              <p className="text-sm font-semibold text-gray-800">{t.upiHelpLabel} &rsaquo;</p>
+            </a>
           </div>
         </section>
 
