@@ -35,8 +35,8 @@ html {
 
 /* Glass card - light theme */
 .glass-card {
-  background: #F8F7FC;
-  border: 1px solid #EEEBF5;
+  background: #F7F8FA;
+  border: 1px solid #E8EAED;
   box-shadow: none;
 }
 
@@ -95,7 +95,7 @@ html {
 /* Category icon: mono → color on hover/active */
 /* Icon: purple tint on small cards, category tint on wide */
 .cat-icon {
-  background-color: #F0EBFA;
+  background-color: #6C849D0D;
 }
 
 .bento-card-wide .cat-icon {
@@ -103,7 +103,7 @@ html {
 }
 
 .cat-icon svg {
-  fill: #8B7AB8;
+  fill: #6C849D;
   transition: fill 0.2s ease;
 }
 
@@ -123,7 +123,7 @@ html {
 
 .bento-card-wide {
   background: linear-gradient(135deg, var(--cat-bg) 0%, var(--cat-bg) 30%, transparent 80%);
-  border: 1px solid #EEEBF5;
+  border: 1px solid #E8EAED;
 }
 
 .border-glow {

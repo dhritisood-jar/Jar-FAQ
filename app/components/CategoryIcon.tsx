@@ -3,7 +3,6 @@
 import SavingsOutlinedIcon from "@mui/icons-material/SavingsOutlined";
 import VerifiedUserOutlinedIcon from "@mui/icons-material/VerifiedUserOutlined";
 import CreditCardOutlinedIcon from "@mui/icons-material/CreditCardOutlined";
-import ReceiptLongOutlinedIcon from "@mui/icons-material/ReceiptLongOutlined";
 import AutorenewOutlinedIcon from "@mui/icons-material/AutorenewOutlined";
 import AccountBalanceOutlinedIcon from "@mui/icons-material/AccountBalanceOutlined";
 import CardGiftcardOutlinedIcon from "@mui/icons-material/CardGiftcardOutlined";
@@ -21,12 +20,12 @@ const s = 24;
 
 const iconMap: Record<string, React.ReactNode> = {
   jar: (
-    <svg width={s} height={s} viewBox="0 0 33 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <rect width="33" height="32" rx="8" fill="#43197A"/>
-      <circle cx="16.6795" cy="16.7312" r="5.06429" fill="url(#paint0_linear_jar)"/>
-      <path fillRule="evenodd" clipRule="evenodd" d="M14.6328 4.59783C14.7119 4.51881 14.8414 4.51854 14.915 4.60271C15.3009 5.04389 15.5521 5.58902 15.6357 6.17205C15.7289 6.82212 15.609 7.48549 15.2939 8.0617C14.9789 8.63776 14.4852 9.09603 13.8877 9.36834C13.4831 9.55268 13.0451 9.6439 12.6055 9.6408C10.9378 9.65255 9.58863 11.0096 9.58789 12.6799V20.7824C9.58789 22.4604 10.949 23.8212 12.627 23.8215H20.7295C22.4076 23.8214 23.7686 22.4605 23.7686 20.7824V12.6799C23.7678 11.0023 22.4072 9.64082 20.7295 9.6408H19.7188V9.64763C19.1836 9.64763 18.6696 9.86122 18.291 10.2394C17.9126 10.6179 17.6995 11.132 17.6992 11.6672H17.6924V15.8928L18.584 15.0021C18.9795 14.6077 19.6214 14.6072 20.0166 15.0021C20.4111 15.3973 20.4105 16.0383 20.0166 16.4338L17.3975 19.0529C17.1997 19.2507 16.9398 19.3498 16.6807 19.3498C16.6161 19.3498 16.5509 19.3435 16.4873 19.3312C16.4238 19.3189 16.3605 19.3002 16.2998 19.2756C16.2087 19.2386 16.1213 19.1878 16.042 19.1232L15.9648 19.0529L13.3467 16.4338C12.9514 16.0382 12.9512 15.3976 13.3467 15.0021C13.7422 14.6077 14.3831 14.6072 14.7783 15.0021L15.667 15.8908V11.6672C15.6673 10.593 16.094 9.56148 16.8535 8.80193C17.6126 8.04323 18.6426 7.61609 19.7158 7.61541H20.7295C23.5259 7.61543 25.7932 9.88358 25.7939 12.6799V20.7824L25.7871 21.0431C25.6558 23.6326 23.5797 25.7087 20.9902 25.84L20.7295 25.8469H12.627L12.3662 25.84C9.6906 25.7042 7.5625 23.4918 7.5625 20.7824V12.6799C7.56322 9.97108 9.69101 7.75803 12.3662 7.62224L12.626 7.61541C12.7706 7.61564 12.9147 7.58621 13.0479 7.52556C13.2469 7.4348 13.4115 7.28195 13.5166 7.09002C13.6216 6.8979 13.6619 6.6759 13.6309 6.45916C13.6094 6.30988 13.555 6.16748 13.4727 6.04314C13.4109 5.94991 13.4082 5.8224 13.4873 5.74334L14.6328 4.59783Z" fill="white"/>
+    <svg width={s} height={s} viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" className="rounded-lg">
+      <rect width="32" height="32" rx="6.85714" fill="#160829"/>
+      <circle cx="15.9994" cy="17.1863" r="5.71429" fill="url(#paint0_linear_jar)"/>
+      <path d="M13.6904 3.49523C13.7797 3.40617 13.9257 3.40529 14.0088 3.50012C14.4441 3.99784 14.7278 4.61287 14.8223 5.27062C14.9275 6.00398 14.7918 6.75237 14.4365 7.40246C14.081 8.05262 13.5239 8.57075 12.8496 8.87805C12.4014 9.08227 11.9167 9.18542 11.4297 9.18566V9.18664H11.4287C9.53564 9.18694 8.00134 10.7213 8.00098 12.6144V21.7579C8.00113 23.6512 9.53551 25.1863 11.4287 25.1866H20.5723C22.4656 25.1865 24.0008 23.6513 24.001 21.7579V12.6144C24.0006 10.7212 22.4655 9.18679 20.5723 9.18664H19.4297V9.19348C18.8256 9.19351 18.2456 9.43343 17.8184 9.86047C17.3911 10.2877 17.1515 10.8676 17.1514 11.4718H17.1426V16.2413L18.1494 15.2355C18.5957 14.7899 19.3195 14.7896 19.7656 15.2355C20.211 15.6816 20.211 16.4055 19.7656 16.8517L16.8096 19.8068C16.6566 19.9596 16.4701 20.0585 16.2744 20.1066C16.2311 20.1173 16.1867 20.1264 16.1426 20.132C16.0958 20.1377 16.048 20.1407 16.001 20.1407C15.7083 20.141 15.4148 20.0299 15.1914 19.8068L12.2363 16.8517C11.7903 16.4054 11.7902 15.6817 12.2363 15.2355C12.6826 14.7898 13.4064 14.7896 13.8525 15.2355L14.8564 16.2394V11.4718H14.8584C14.8585 10.2595 15.34 9.09659 16.1973 8.23937C17.0545 7.38233 18.2175 6.90055 19.4297 6.90051H20.5723L20.8662 6.90832C23.8852 7.06145 26.2858 9.55745 26.2861 12.6144V21.7579L26.2793 22.0519C26.1311 24.9736 23.788 27.3168 20.8662 27.465L20.5723 27.4718H11.4287C8.37174 27.4715 5.87579 25.0709 5.72266 22.0519L5.71484 21.7579V12.6144C5.7152 9.45895 8.27425 6.90081 11.4297 6.90051C11.5916 6.90021 11.7533 6.86684 11.9023 6.79895C12.1271 6.69646 12.3131 6.5235 12.4316 6.30676C12.5501 6.09002 12.5946 5.84033 12.5596 5.59582C12.5354 5.42717 12.4739 5.26655 12.3809 5.12609C12.3112 5.02089 12.3092 4.87743 12.3984 4.7882L13.6904 3.49523Z" fill="white"/>
       <defs>
-        <linearGradient id="paint0_linear_jar" x1="20.2245" y1="13.1862" x2="11.6152" y2="17.2376" gradientUnits="userSpaceOnUse">
+        <linearGradient id="paint0_linear_jar" x1="19.9994" y1="13.1863" x2="10.2852" y2="17.7578" gradientUnits="userSpaceOnUse">
           <stop stopColor="#A841FF"/>
           <stop offset="1" stopColor="#36A2FF"/>
         </linearGradient>
@@ -34,84 +33,25 @@ const iconMap: Record<string, React.ReactNode> = {
     </svg>
   ),
   "jar-gold": (
-    <svg width={s} height={Math.round(s * 16 / 30)} viewBox="0 0 30 16" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <path d="M20.6309 8.90076H9.34826C9.17847 8.90076 9.02232 8.99374 8.94143 9.14302L5.80077 14.9385C5.63369 15.2469 5.85692 15.6217 6.2076 15.6217H20.1681C20.4237 15.6217 20.6309 15.4146 20.6309 15.159V8.90076Z" fill="#F4C430"/>
-      <path d="M19.4967 14.9563C19.4226 14.7888 19.2566 14.6808 19.0735 14.6808H6.2282C6.05701 14.6808 5.89933 14.7738 5.81649 14.9236C5.6431 15.2372 5.86989 15.6217 6.2282 15.6217H19.0803C19.4148 15.6217 19.6388 15.2777 19.5035 14.9718L19.4967 14.9563Z" fill="#CC7A29"/>
-      <path d="M26.1823 9.42575C26.0283 9.10487 25.7039 8.90076 25.348 8.90076H20.0608C19.7049 8.90076 19.3805 9.10487 19.2265 9.42575L16.889 14.2958C16.5941 14.9102 17.0418 15.6217 17.7233 15.6217H27.6855C28.367 15.6217 28.8147 14.9102 28.5198 14.2958L26.1823 9.42575Z" fill="#F8DC83"/>
-      <path d="M28.6367 14.5464C27.6704 12.5301 23.0174 8.90076 19.4792 8.90076H25.3484C25.7045 8.90076 26.029 9.1051 26.1829 9.42625L28.6367 14.5464Z" fill="white"/>
-      <path opacity="0.7" d="M14.6822 8.90076H16.854L10.5648 15.6444H8.18945L14.6822 8.90076Z" fill="black"/>
-      <path d="M2.01183 9.75633C2.04068 9.67223 2.08848 9.5959 2.15155 9.53324L11.5772 0.168414C11.6858 0.0605427 11.8326 0 11.9857 0H17.1577C17.4621 0 17.7625 0.068495 18.0368 0.200408L21.6083 1.91805C21.9607 2.08752 22.0476 2.55015 21.7806 2.8359L10.0097 15.4378C9.90011 15.5551 9.74675 15.6217 9.58619 15.6217H0.811443C0.413767 15.6217 0.134244 15.2304 0.263268 14.8542L2.01183 9.75633Z" fill="#FBE7AC"/>
-      <path d="M8.04477 9.37246C7.88499 9.52884 7.82941 9.76318 7.90195 9.97465L9.73453 15.3175C9.78182 15.4553 9.95893 15.4932 10.0584 15.3867L21.7816 2.83586C22.0485 2.55012 21.9617 2.08748 21.6093 1.91801L17.9873 0.17606C17.7675 0.0703583 17.505 0.113568 17.3307 0.284155L8.04477 9.37246Z" fill="#F4C430"/>
-      <path d="M9.59375 14.8848L9.73597 15.3131C9.78217 15.4522 9.96041 15.4912 10.0605 15.384L21.7754 2.84209C22.044 2.55453 21.9541 2.0886 21.5977 1.9217L21.5852 1.91584L9.59375 14.8848Z" fill="#CC7A29"/>
-      <path d="M2.55322 9.13322C2.36977 9.31549 2.49885 9.62854 2.75745 9.62854H7.54482C7.69636 9.62854 7.84187 9.56918 7.95017 9.46319L17.2807 0.331279C17.4044 0.210199 17.3187 4.76837e-05 17.1456 4.76837e-05H11.9847C11.8316 4.76837e-05 11.6848 0.0605907 11.5762 0.168462L2.55322 9.13322Z" fill="#F8DC83"/>
-      <path d="M1.98854 9.82429C2.0287 9.70719 2.13883 9.62854 2.26262 9.62854L7.4373 9.62854C7.64363 9.62854 7.82717 9.75962 7.89412 9.95479L9.75014 15.3659C9.79314 15.4913 9.69997 15.6218 9.56741 15.6218H0.811442C0.413767 15.6218 0.134244 15.2304 0.263268 14.8542L1.98854 9.82429Z" fill="#F8DC83"/>
-      <path d="M1.94278 9.50809C1.89179 9.50645 1.84077 9.50562 1.78975 9.50562L1.94278 9.50809C5.42803 9.62055 8.8328 13.5337 9.78516 15.5209L7.8608 9.75306C7.83082 9.6632 7.74739 9.60205 7.65267 9.60052L1.94278 9.50809Z" fill="white"/>
-    </svg>
+    <img src="/gold.svg" alt="Jar Gold" width={s * 1.6} height={s * 1.6} style={{ objectFit: "contain" }} />
   ),
   "jar-silver": (
-    <svg width={s} height={s} viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <path d="M22.5293 17.174H10.8309C10.6527 17.174 10.4887 17.2714 10.4036 17.4279L7.15518 23.4003C6.9789 23.7244 7.21352 24.1191 7.58246 24.1191H22.0429C22.3115 24.1191 22.5293 23.9013 22.5293 23.6327V17.174Z" fill="url(#paint0_silver)"/>
-      <path d="M20.4099 18.014C20.4964 17.8384 20.3686 17.6329 20.1729 17.6329H11.2622C11.1674 17.6329 11.0799 17.6837 11.0328 17.766L8.47651 22.2341C8.37573 22.4102 8.50292 22.6295 8.70587 22.6295H17.971C18.0717 22.6295 18.1636 22.5724 18.208 22.4821L20.4099 18.014Z" fill="url(#paint1_silver)"/>
-      <path opacity="0.46" d="M7.30664 23.1223H18.5801C11.3664 22.3749 9.81583 20.5592 9.31641 19.428L7.30664 23.1223Z" fill="url(#paint2_silver)"/>
-      <path d="M21.3567 23.4355C21.2787 23.2598 21.1046 23.1466 20.9124 23.1466H7.59187C7.41524 23.1466 7.25251 23.2424 7.1668 23.3968C6.98695 23.7209 7.22128 24.1189 7.59187 24.1189H20.9124C21.2641 24.1189 21.4994 23.757 21.3567 23.4355Z" fill="url(#paint3_silver)"/>
-      <path d="M10.8311 17.2462C10.6793 17.2462 10.5394 17.3288 10.4668 17.462L7.21875 23.4347C7.06866 23.7106 7.268 24.0467 7.58203 24.047H22.043C22.2717 24.047 22.4569 23.8616 22.457 23.6329V17.2462H10.8311Z" stroke="url(#paint4_silver)" strokeWidth="0.144133"/>
-      <path d="M27.416 17.2462H21.9473C21.6013 17.2462 21.2859 17.4443 21.1357 17.756L18.7266 22.755C18.4385 23.3529 18.8744 24.0468 19.5381 24.047H29.8242C30.488 24.047 30.9238 23.353 30.6357 22.755L28.2275 17.756C28.0774 17.4443 27.762 17.2462 27.416 17.2462Z" fill="url(#paint5_silver)" stroke="url(#paint6_silver)" strokeWidth="0.144133"/>
-      <path opacity="0.45" d="M27.559 18.3181C27.4298 18.0499 27.1584 17.8794 26.8606 17.8794H22.5025C22.2048 17.8794 21.9334 18.0499 21.8042 18.3181L19.885 22.302C19.6371 22.8166 20.0121 23.4135 20.5833 23.4135H28.7799C29.3511 23.4135 29.7261 22.8166 29.4782 22.302L27.559 18.3181Z" fill="url(#paint7_silver)"/>
-      <path d="M18.5654 23.1466C18.5657 23.6575 18.9754 24.1192 19.5381 24.1193H29.8242C30.387 24.1193 30.7966 23.6575 30.7969 23.1466H18.5654Z" fill="url(#paint8_silver)"/>
-      <path opacity="0.57" d="M30.834 23.0078C29.8318 20.9243 25.0058 17.174 21.3363 17.174H27.4163C27.7901 17.174 28.1309 17.3882 28.2929 17.7251L30.834 23.0078Z" fill="url(#paint9_silver)"/>
-      <path d="M18.1016 23.1221H8.13236" stroke="url(#paint10_silver)" strokeWidth="0.144133"/>
-      <path opacity="0.2" d="M16.1007 17.1376H18.3896L11.7613 24.245H9.25781L16.1007 17.1376Z" fill="#7E0000"/>
-      <path d="M2.74729 18.0375C2.77769 17.9489 2.82807 17.8684 2.89454 17.8024L12.8286 7.9325C12.943 7.81881 13.0978 7.755 13.2591 7.755H18.71C19.0308 7.755 19.3475 7.82719 19.6366 7.96622L23.4007 9.7765C23.772 9.95511 23.8636 10.4427 23.5823 10.7439L11.1765 24.0254C11.061 24.1491 10.8994 24.2193 10.7302 24.2193H1.48216C1.06304 24.2193 0.768438 23.8068 0.90442 23.4103L2.74729 18.0375Z" fill="url(#paint11_silver)"/>
-      <path d="M9.1038 17.6337C8.9354 17.7985 8.87683 18.0455 8.95327 18.2684L10.8847 23.8993C10.9345 24.0446 11.1212 24.0845 11.2261 23.9723L23.5815 10.7446C23.8628 10.4434 23.7713 9.95581 23.3999 9.7772L19.5825 7.9413C19.3509 7.8299 19.0743 7.87544 18.8906 8.05522L9.1038 17.6337Z" fill="url(#paint12_silver)"/>
-      <path opacity="0.36" d="M9.62399 17.8163C9.48144 17.9559 9.43185 18.1649 9.49657 18.3536L11.1316 23.1204C11.1738 23.2434 11.3318 23.2772 11.4206 23.1821L21.8799 11.9845C22.118 11.7295 22.0405 11.3168 21.7261 11.1656L18.4945 9.61144C18.2985 9.51713 18.0643 9.55568 17.9088 9.70788L9.62399 17.8163Z" fill="url(#paint13_silver)"/>
-      <path d="M10.7383 23.4434L10.8882 23.8947C10.9369 24.0413 11.1247 24.0824 11.2302 23.9695L23.5769 10.7511C23.86 10.448 23.7652 9.95699 23.3897 9.78108L23.3765 9.77491L10.7383 23.4434Z" fill="url(#paint14_silver)"/>
-      <path d="M8.5791 17.8524C8.72551 17.8524 8.86607 17.7947 8.9707 17.6923L18.8047 8.06824C18.9024 7.97253 18.8341 7.80652 18.6973 7.80652H13.2588C13.1111 7.80652 12.9691 7.86464 12.8643 7.96863L2.91602 17.8524H8.5791Z" fill="url(#paint15_silver)" stroke="url(#paint16_silver)" strokeWidth="0.101797"/>
-      <path opacity="0.75" d="M18.6973 7.75537C18.8797 7.75537 18.9702 7.97737 18.8398 8.10498L12.1738 14.6284C15.7805 9.98223 14.6094 8.52253 14.2119 7.75537H18.6973Z" fill="url(#paint17_silver)"/>
-      <path d="M10.9365 23.8811C10.9728 23.987 11.109 24.0164 11.1855 23.9348L23.541 10.7073C23.7969 10.4333 23.7139 9.98892 23.376 9.82642L19.5586 7.99048C19.3479 7.88925 19.0958 7.93145 18.9287 8.09497L9.14258 17.6731C8.98946 17.823 8.93552 18.0476 9.00488 18.2502L10.9365 23.8811Z" stroke="url(#paint18_silver)" strokeWidth="0.110143"/>
-      <path d="M3.01172 17.9579H8.46582C8.65943 17.9581 8.83154 18.0815 8.89453 18.2645L10.8506 23.9677C10.8837 24.0641 10.8119 24.1649 10.71 24.1649H1.48242C1.10113 24.1649 0.832441 23.7893 0.956055 23.4286L2.77441 18.1278C2.80911 18.0266 2.90477 17.9579 3.01172 17.9579Z" fill="url(#paint19_silver)" stroke="url(#paint20_silver)" strokeWidth="0.110143"/>
-      <path fillRule="evenodd" clipRule="evenodd" d="M10.9036 23.95C10.9432 24.0656 10.8727 24.1855 10.761 24.2136H1.40063C1.0262 24.1642 0.777753 23.7809 0.904539 23.4109L0.909422 23.3953H10.7131L10.9036 23.95Z" fill="url(#paint21_silver)"/>
-      <path d="M11.9258 22.168L23.239 9.92638" stroke="url(#paint22_silver)" strokeWidth="0.110143"/>
-      <path opacity="0.57" d="M10.9414 24.1139L8.91326 18.035C8.88167 17.9403 8.79373 17.8758 8.69391 17.8742L2.67656 17.7768C2.62281 17.775 2.56889 17.7742 2.51478 17.7742L2.67656 17.7768C5.89651 17.8811 8.45904 21.0824 10.148 24.1139H10.9414Z" fill="url(#paint23_silver)"/>
-      <path opacity="0.45" d="M3.39784 18.7543C3.43093 18.6578 3.52164 18.593 3.62362 18.593L7.88631 18.593C8.05628 18.593 8.20747 18.701 8.26261 18.8618L9.79152 23.3192C9.82695 23.4225 9.7502 23.53 9.641 23.53H2.4282C2.10061 23.53 1.87035 23.2076 1.97663 22.8977L3.39784 18.7543Z" fill="url(#paint24_silver)"/>
-      <defs>
-        <linearGradient id="paint0_silver" x1="17.9113" y1="21.5939" x2="16.8048" y2="18.8947" gradientUnits="userSpaceOnUse"><stop stopColor="#B8CBF2"/><stop offset="1" stopColor="#5A8CC6"/></linearGradient>
-        <linearGradient id="paint1_silver" x1="16.9808" y1="20.8128" x2="16.2328" y2="18.8263" gradientUnits="userSpaceOnUse"><stop stopColor="#B8CBF2"/><stop offset="1" stopColor="#5A8CC6"/></linearGradient>
-        <linearGradient id="paint2_silver" x1="12.9434" y1="19.428" x2="9.88835" y2="24.4334" gradientUnits="userSpaceOnUse"><stop stopColor="white" stopOpacity="0"/><stop offset="1" stopColor="white"/></linearGradient>
-        <linearGradient id="paint3_silver" x1="17.2973" y1="23.7654" x2="17.2706" y2="23.3256" gradientUnits="userSpaceOnUse"><stop stopColor="#B8CBF2"/><stop offset="1" stopColor="#5A8CC6"/></linearGradient>
-        <linearGradient id="paint4_silver" x1="12.7094" y1="17.1765" x2="14.1266" y2="24.2237" gradientUnits="userSpaceOnUse"><stop stopColor="#A9C1EB"/><stop offset="1" stopColor="#A9C1EB"/></linearGradient>
-        <linearGradient id="paint5_silver" x1="24.6815" y1="17.174" x2="24.6815" y2="24.1191" gradientUnits="userSpaceOnUse"><stop stopColor="#B8CBF2"/><stop offset="1" stopColor="#739DD2"/></linearGradient>
-        <linearGradient id="paint6_silver" x1="23.0368" y1="17.1765" x2="24.6815" y2="24.1191" gradientUnits="userSpaceOnUse"><stop stopColor="#A9C1EB"/><stop offset="0.814149" stopColor="#A9C1EB"/></linearGradient>
-        <linearGradient id="paint7_silver" x1="24.6816" y1="17.8794" x2="24.6816" y2="23.4135" gradientUnits="userSpaceOnUse"><stop stopColor="white"/><stop offset="1" stopColor="white" stopOpacity="0"/></linearGradient>
-        <linearGradient id="paint8_silver" x1="31.815" y1="23.6329" x2="16.9242" y2="23.6329" gradientUnits="userSpaceOnUse"><stop stopColor="#709BD0"/><stop offset="1" stopColor="#B8CBF2"/></linearGradient>
-        <linearGradient id="paint9_silver" x1="28.6097" y1="17.1775" x2="26.7805" y2="21.0905" gradientUnits="userSpaceOnUse"><stop stopColor="white"/><stop offset="1" stopColor="white" stopOpacity="0"/></linearGradient>
-        <linearGradient id="paint10_silver" x1="18.1016" y1="23.6221" x2="8.13236" y2="23.6221" gradientUnits="userSpaceOnUse"><stop stopColor="#A9C1EB"/><stop offset="0.791043" stopColor="#719BD1"/><stop offset="1" stopColor="#A9C1EB"/></linearGradient>
-        <linearGradient id="paint11_silver" x1="11.6098" y1="15.2526" x2="11.0355" y2="24.2135" gradientUnits="userSpaceOnUse"><stop stopColor="#DCE3F6"/><stop offset="0.270422" stopColor="#DBE5F8"/><stop offset="1" stopColor="#84A9D8"/></linearGradient>
-        <linearGradient id="paint12_silver" x1="13.3159" y1="13.742" x2="17.0529" y2="17.479" gradientUnits="userSpaceOnUse"><stop stopColor="#B8CBF2"/><stop offset="1" stopColor="#5A8CC6"/></linearGradient>
-        <linearGradient id="paint13_silver" x1="9.39062" y1="17.6939" x2="12.3881" y2="18.937" gradientUnits="userSpaceOnUse"><stop stopColor="white"/><stop offset="1" stopColor="#D2DCF4" stopOpacity="0"/></linearGradient>
-        <linearGradient id="paint14_silver" x1="10.7383" y1="16.9974" x2="24.1502" y2="16.9974" gradientUnits="userSpaceOnUse"><stop stopColor="#5A7CC8"/><stop offset="1" stopColor="#48619A" stopOpacity="0.54"/></linearGradient>
-        <linearGradient id="paint15_silver" x1="10.9949" y1="17.9032" x2="10.9949" y2="7.75541" gradientUnits="userSpaceOnUse"><stop stopColor="#DADDFE"/><stop offset="1" stopColor="#99B0E4"/></linearGradient>
-        <linearGradient id="paint16_silver" x1="13.0108" y1="17.8994" x2="10.2088" y2="7.9774" gradientUnits="userSpaceOnUse"><stop stopColor="#F0FBFF"/><stop offset="0.814149" stopColor="#F0FBFF" stopOpacity="0.24"/></linearGradient>
-        <linearGradient id="paint17_silver" x1="13.1631" y1="9.31355" x2="19.264" y2="7.7548" gradientUnits="userSpaceOnUse"><stop stopColor="white" stopOpacity="0"/><stop offset="1" stopColor="white"/></linearGradient>
-        <linearGradient id="paint18_silver" x1="18.3712" y1="24.2139" x2="11.4982" y2="10.2038" gradientUnits="userSpaceOnUse"><stop stopColor="#5F8FC8"/><stop offset="0.814149" stopColor="#F0FBFF" stopOpacity="0.24"/></linearGradient>
-        <linearGradient id="paint19_silver" x1="5.81119" y1="17.9032" x2="5.81119" y2="24.2197" gradientUnits="userSpaceOnUse"><stop stopColor="#D9D7FC"/><stop offset="1" stopColor="#96C4F3"/></linearGradient>
-        <linearGradient id="paint20_silver" x1="7.0854" y1="17.9055" x2="5.36402" y2="24.0953" gradientUnits="userSpaceOnUse"><stop stopColor="#F0FBFF"/><stop offset="0.814149" stopColor="#F0FBFF" stopOpacity="0.24"/></linearGradient>
-        <linearGradient id="paint21_silver" x1="0.0351128" y1="23.8044" x2="12.2624" y2="23.8044" gradientUnits="userSpaceOnUse"><stop stopColor="#5C6DB0"/><stop offset="1" stopColor="#5C6DB0" stopOpacity="0.24"/></linearGradient>
-        <linearGradient id="paint22_silver" x1="12.293" y1="22.5073" x2="23.6062" y2="10.2657" gradientUnits="userSpaceOnUse"><stop stopColor="#C490F1" stopOpacity="0"/><stop offset="0.791043" stopColor="#EAF5FF"/><stop offset="1" stopColor="#C490F1" stopOpacity="0"/></linearGradient>
-        <linearGradient id="paint23_silver" x1="8.96795" y1="17.778" x2="6.73362" y2="21.6802" gradientUnits="userSpaceOnUse"><stop stopColor="white"/><stop offset="1" stopColor="white" stopOpacity="0"/></linearGradient>
-        <linearGradient id="paint24_silver" x1="5.81179" y1="18.593" x2="5.81179" y2="23.53" gradientUnits="userSpaceOnUse"><stop stopColor="white"/><stop offset="1" stopColor="white" stopOpacity="0"/></linearGradient>
-      </defs>
-    </svg>
+    <img src="/silver.svg" alt="Jar Silver" width={s * 1.6} height={s * 1.6} style={{ objectFit: "contain" }} />
   ),
   kyc:                    <VerifiedUserOutlinedIcon sx={{ fontSize: s }} />,
   "upi-id":               <CreditCardOutlinedIcon sx={{ fontSize: s }} />,
-  "payments-savings":     <ReceiptLongOutlinedIcon sx={{ fontSize: s }} />,
+  "payments-savings": (
+    <img src="/payIcon.svg" alt="Payments & Savings" width={s} height={s} style={{ objectFit: "contain" }} />
+  ),
   "autopay-subscription": <AutorenewOutlinedIcon sx={{ fontSize: s }} />,
   withdrawal:             <AccountBalanceOutlinedIcon sx={{ fontSize: s }} />,
   "refer-earn":           <CardGiftcardOutlinedIcon sx={{ fontSize: s }} />,
   rewards:                <EmojiEventsOutlinedIcon sx={{ fontSize: s }} />,
   profile:                <PersonOutlinedIcon sx={{ fontSize: s }} />,
   nominee:                <GroupOutlinedIcon sx={{ fontSize: s }} />,
-  loans:                  <DescriptionOutlinedIcon sx={{ fontSize: s }} />,
+  loans: (
+    <img src="/loanicon1.svg" alt="Loans" width={s * 1.6} height={s * 1.6} style={{ objectFit: "contain" }} />
+  ),
   "jar-pay": (
     <svg width={s} height={Math.round(s * 12 / 35)} viewBox="0 0 35 12" fill="none" xmlns="http://www.w3.org/2000/svg">
       <path d="M0.278789 10.0233H0.532944L0.296687 10.9822C0.260891 11.1247 0.26805 11.2324 0.318165 11.3018C0.36828 11.3748 0.457772 11.4095 0.586639 11.4095C0.715507 11.4095 0.822897 11.3748 0.908809 11.3018C0.991141 11.2289 1.05199 11.1247 1.08779 10.9822L1.32405 10.0233H1.58178L1.33837 11.0065C1.28467 11.2219 1.1916 11.3818 1.05557 11.486C0.919547 11.5937 0.744145 11.6458 0.525786 11.6458C0.307427 11.6458 0.157081 11.5937 0.074749 11.486C-0.00758302 11.3818 -0.0219019 11.2185 0.0317929 11.0065L0.27521 10.0233H0.278789Z" fill="#1A003D"/>

@@ -38,7 +38,7 @@ export const faqData: FAQCategory[] = [
             id: "what-is-jar",
             question: "What is Jar?",
             answer:
-              "**Jar** is an investment app that helps you invest **small amounts** into **digital gold** and **silver**.\n\nYou can start with as little as **₹10**, grow your **savings automatically** through daily, weekly and monthly micro-savings or choose to invest lumpsum through **Instant** Save /One time investment options, and **withdraw anytime** as **Cash** or even get **100% hallmark** physical gold/silver coins and jewellery delivered at your doorstep.",
+              "**Jar** is an app that helps you invest **small amounts** into **digital gold** and **silver**.\n\nYou can start with as little as **₹10**, grow your **savings automatically** through daily, weekly and monthly micro-savings or choose to save lumpsum through **Instant Save** or **One time investment** options, and **withdraw anytime** as **Cash** or even get **100% hallmark** physical gold or silver coins and jewellery delivered at your doorstep.",
             supportActionable: "Solved by FAQ",
             faqContent: "Video",
           },
@@ -54,7 +54,7 @@ export const faqData: FAQCategory[] = [
             id: "how-to-start-saving",
             question: "How do I start saving in Jar?",
             answer:
-              "Saving in Jar is **simple** and **flexible**. You can start saving in **24K digital gold** from just **₹10**.\n\nWays to save on Jar:\n• Daily Savings – Save a fixed amount every day\n• Weekly Savings – Save a fixed amount every week\n• Monthly Savings – Save a fixed amount every month\n• Manual Savings – Add money anytime you want\n• Round-Off – Jar rounds up your online spends and invests the spare change\n\nAll your savings are securely stored in digital gold, and you can track, grow, or withdraw anytime.",
+              "Saving in Jar is **simple** and **flexible**. You can start saving in **24K digital gold** from just **₹10**.\n\nWays to save on Jar:\n1. Daily Savings - Save a fixed amount every day\n2. Weekly Savings - Save a fixed amount every week\n3. Monthly Savings - Save a fixed amount every month\n4. Manual Savings - Add money anytime you want\n5. Round-Off - Jar rounds up your online spends and invests the spare change\n\nAll your savings are securely stored in digital gold, and you can track, grow, or withdraw anytime.",
             supportActionable: "Solved by FAQ",
             faqContent: "Video",
           },
@@ -62,7 +62,7 @@ export const faqData: FAQCategory[] = [
             id: "jar-different-from-others",
             question: "How is Jar different from other investment apps?",
             answer:
-              "Unlike traditional apps that require large investments, Jar focuses on **micro-savings**.\n\nIt helps you invest small amounts **regularly**, making it easy to **build wealth** in gold and silver **without** needing **big money** or **active effort**.\n\nYou can start with as little as ₹10, grow your savings automatically through daily, weekly and monthly micro-savings or choose to invest lumpsum through Instant Save options, and **withdraw anytime** as cash or even get 100% hallmark physical gold/silver coins and jewellery delivered.",
+              "Unlike traditional apps that require large investments, Jar focuses on **micro-savings**.\n\nIt helps you invest small amounts **regularly**, making it easy to **build wealth** in gold and silver **without** needing **big money** or **effort**.\n\nYou can start with as little as ₹10, grow your savings automatically through daily, weekly and monthly micro-savings or choose to invest lumpsum through Instant Save options, and **withdraw anytime** as cash or even get 100% hallmark physical gold or silver coins and jewellery delivered.",
             supportActionable: "Solved by FAQ",
             faqContent: "Video",
           },
@@ -71,7 +71,7 @@ export const faqData: FAQCategory[] = [
             question:
               "Why should I invest in digital gold/silver than physical gold/silver?",
             answer:
-              "**Digital gold and silver** let you invest without **worrying** about **storage**, **safety**, or **making charges**. You can buy small amounts anytime, track value in real-time, and still convert it into physical gold/silver whenever you want.\n\n- Start small – Invest from just ₹10\n- No making charges\n- Zero storage cost – Stored securely at no extra charge\n- High purity – 24K gold (99.99%)\n- Easy access – Buy, track, sell, or withdraw anytime",
+              "**Digital gold and silver** let you invest without **worrying** about **storage**, **safety**, or **making charges**. You can save small amounts anytime, track value in real-time, and still convert it into physical gold or silver whenever you want.\n\n- Start small – Invest from just ₹10\n- No making charges\n- Zero storage cost – Stored securely at no extra charge\n- High purity – 24K gold (99.99% purity)\n- Easy access – Buy, track, sell, or withdraw anytime",
             supportActionable: "Solved by FAQ",
             faqContent: "Video",
           },
@@ -221,9 +221,10 @@ export const faqData: FAQCategory[] = [
             id: "download-membership-card",
             question: "Can I download the Membership Card?",
             answer:
-              "Yes. You can download your Membership Card and certificates from the **Jar Safety Centre**. Save them to your device or print them for your records. You can also share them with family.",
+              "Yes. You can download your Membership Card and certificates from the **Jar Safety Centre**. Save them to your device or print them for your records. You can also share them with family.\n\n**Note**: Membership Card is only available on Android devices.",
             supportActionable: "In App Redirection",
             faqContent: "Text Suffices",
+            deeplink: "https://dl.myjar.app/jarSecurityCenter/LANDING_SCREEN",
           },
           {
             id: "why-become-member",
@@ -287,7 +288,7 @@ export const faqData: FAQCategory[] = [
               "To set up Daily Savings:\n\n1. Open the Jar app\n2. Select **Daily Savings**\n3. Enter the **amount** you want to save daily\n4. Tap **Proceed**\n5. Select your payment menthod and setup autopay\n\nOnce done, the first debit for your daily savings will happen **within 24 hours** of setup, usually this happens immediately.",
             supportActionable: "In App Redirection",
             faqContent: "Text Suffices",
-            deeplink: "https://www.myjar.app/",
+            deeplink: "https://dl.myjar.app/dailySaving",
           },
           {
             id: "first-daily-savings-debit",
@@ -314,7 +315,7 @@ export const faqData: FAQCategory[] = [
               "To Manage your active savings plan:\n\n1. Open your Jar App.\n2. Tap on the **Profile** icon at the top left corner.\n3. Scroll down to the **Jar Gold** section. All active plans will be displayed here, with **Active** highlighted in green.\n4. Tap on the **Active Plan** to view details such as total savings, subscription amount, and total days invested under the latest plan.\n5. Scroll down to see the option to increase your savings.\n6. Further down, you'll find **Manage Savings**.\n7. Tap **Manage Savings** to customize your savings plan.",
             supportActionable: "In App Redirection",
             faqContent: "Text Suffices",
-            deeplink: "https://www.myjar.app/",
+            deeplink: "https://dl.myjar.app/dailySavingSettings",
           },
           {
             id: "daily-savings-autopay-fails",
@@ -337,10 +338,10 @@ export const faqData: FAQCategory[] = [
             id: "pause-daily-savings",
             question: "How do I Pause my Savings Plan? (Daily)",
             answer:
-              "To Pause your active savings plan:\n\n1. Open your Jar App.\n2. Tap on the **Profile** icon at the top left corner.\n3. Scroll down to the **Jar Gold** section. All active plans will be displayed here, with **Active** highlighted in green.\n4. Tap on the **Active Plan** to view details such as total savings, subscription amount, and total days invested under the latest plan.\n5. Scroll down to see the option to increase your savings.\n6. Further down, you'll find **Manage Savings**.\n7. Tap **Manage Savings** and tap **Pause** to pause your plan.\n8. Enter the days for which you want to Pause your plan.\n\nNote: Active will appear only if you have active plan in your account. \"",
+              "To Pause your active savings plan:\n\n1. Open your Jar App.\n2. Tap on the **Profile** icon at the top left corner.\n3. Scroll down to the **Jar Gold** section. All active plans will be displayed here, with **Active** highlighted in green.\n4. Tap on the **Active Plan** to view details such as total savings, subscription amount, and total days invested under the latest plan.\n5. Scroll down to see the option to increase your savings.\n6. Further down, you'll find **Manage Savings**.\n7. Tap **Manage Savings** and tap **Pause** to pause your plan.\n8. Enter the days for which you want to Pause your plan.\n\nNote: Active will appear only if you have active plan in your account.",
             supportActionable: "In App Redirection",
             faqContent: "Text Suffices",
-            deeplink: "https://www.myjar.app/",
+            deeplink: "https://dl.myjar.app/dailySavingSettings",
           },
           {
             id: "stop-daily-savings",
@@ -349,7 +350,7 @@ export const faqData: FAQCategory[] = [
               "To Stop your plan:\n\n1. Open your Jar App.\n2. Tap on the **Profile icon** at the top left corner.\n3. Scroll down to the **Jar Gold** section. All active plans will be displayed here, with **Active** highlighted in green.\n4. Tap on the **Active Plan** to view details such as total savings, subscription amount, and total days invested under the latest plan.\n5. Scroll down to see the option to increase your savings.\n6. Further down, you'll find **Manage Savings**.\n7. Tap **Manage Savings** and tap **Stop** to Stop your plan.\n8. Confirm by tapping on **Stop Savings**.\n\nNote: **Active** will appear only if you have active plan in your account. Incase you want to Stop a **Paused Plan** you will see **Resume**.",
             supportActionable: "In App Redirection",
             faqContent: "Text Suffices",
-            deeplink: "https://www.myjar.app/",
+            deeplink: "https://dl.myjar.app/dailySavingSettings",
           },
           {
             id: "two-debits-daily-savings",
@@ -383,13 +384,37 @@ export const faqData: FAQCategory[] = [
             faqContent: "Text Suffices",
           },
           {
+            id: "first-weekly-savings-debit",
+            question: "When will my first Weekly Savings debit be initiated after setup?",
+            answer:
+              "A **savings subscription amount** is immediately cut after successful autopay setup and added to your Jar savings. The next debit will occur within **7 days** of setting up your Weekly Savings.",
+            supportActionable: "Solved by FAQ",
+            faqContent: "Text Suffices",
+          },
+          {
+            id: "weekly-savings-min-max",
+            question: "What is the minimum and maximum amount allowed for Weekly Savings?",
+            answer:
+              "You can start your Weekly Savings with minimum amount of **₹50** and maximum amount of **₹5000**. If you wish to save more, you can save upto **₹1,00,000** manually through Instant Save.",
+            supportActionable: "Solved by FAQ",
+            faqContent: "Text Suffices",
+          },
+          {
+            id: "weekly-savings-autopay-fails",
+            question: "What will happen if the scheduled Weekly Savings autopay fails?",
+            answer:
+              "If a weekly savings payment is missed for any reason, we'll automatically **retry within** the **next 15 days** to keep your savings on track.",
+            supportActionable: "Solved by FAQ",
+            faqContent: "Text Suffices",
+          },
+          {
             id: "how-setup-weekly-savings",
             question: "How do I set up Weekly Savings?",
             answer:
               "To set up Weekly Savings:\n\n1. Open the Jar app\n2. Select **Weekly Savings**\n3. Enter the **amount** you want to save daily\n4. Tap **Proceed**\n5. Select your payment menthod and setup autopay\n\nOnce done, the first debit for your daily savings will happen **within 7 days** of setup. You can see the schedule of debit through the following steps:\n\n1. Open your Jar App.\n2. Tap on the **Profile icon** at the top left corner.\n3. Scroll down to the **Jar Gold** section. All active plans will be displayed here, with **Active** highlighted in green.\n4. Tap on the **Active Plan** to view the debit schedule.",
             supportActionable: "In App Redirection",
             faqContent: "Text Suffices",
-            deeplink: "https://www.myjar.app/",
+            deeplink: "https://dl.myjar.app/goldSipIntro",
           },
           {
             id: "manage-weekly-savings",
@@ -398,7 +423,7 @@ export const faqData: FAQCategory[] = [
               "To Manage your active savings plan:\n\n1. Open your Jar App.\n2. Tap on the **Profile** icon at the top left corner.\n3. Scroll down to the **Jar Gold** section. All active plans will be displayed here, with **Active** highlighted in green.\n4. Tap on the **Active Plan** to view details such as total savings, subscription amount, and total days invested under the latest plan.\n5. At the bottom, you'll find **Update Savings Plan**.\n6. Tap **Update Savings Plan** to customize your savings plan.",
             supportActionable: "In App Redirection",
             faqContent: "Text Suffices",
-            deeplink: "https://www.myjar.app/",
+            deeplink: "https://dl.myjar.app/goldSipDetails",
           },
           {
             id: "change-weekly-savings-amount",
@@ -415,7 +440,7 @@ export const faqData: FAQCategory[] = [
               "To Pause your active savings plan:\n\n1. Open your Jar App.\n2. Tap on the **Profile** icon at the top left corner.\n3. Scroll down to the **Jar Gold** section. All active plans will be displayed here, with **Active** highlighted in green.\n4. Tap on the **Active Plan** to view details such as total savings, subscription amount, and total days invested under the latest plan.\n5. Scroll down to see the option to increase your savings.\n6. Further down, you'll find **Disable Savings Plan**. Tap on it.\n7. Now Select **Pause** instead. Select the duration and tap **Pause**.",
             supportActionable: "In App Redirection",
             faqContent: "Text Suffices",
-            deeplink: "https://www.myjar.app/",
+            deeplink: "https://dl.myjar.app/goldSipDetails",
           },
           {
             id: "stop-weekly-savings",
@@ -424,7 +449,7 @@ export const faqData: FAQCategory[] = [
               "To Stop your plan:\n\n1. Open your Jar App.\n2. Tap on the **Profile icon** at the top left corner.\n3. Scroll down to the **Jar Gold** section. All active plans will be displayed here, with **Active** highlighted in green.\n4. Tap on the **Active Plan** to view details such as total savings, subscription amount, and total days invested under the latest plan.\n5. Scroll down to see the option to increase your savings.\n6. Further down, you'll find **Disable Savings Plan**. Tap on it.\n7. Now, tap **Diable Savings Plan**.\n\nNote: **Active** will appear only if you have active plan in your account. Incase you want to Stop a **Paused Plan** you will see **Resume**.",
             supportActionable: "In App Redirection",
             faqContent: "Text Suffices",
-            deeplink: "https://www.myjar.app/",
+            deeplink: "https://dl.myjar.app/goldSipDetails",
           },
         ],
       },
@@ -455,7 +480,23 @@ export const faqData: FAQCategory[] = [
               "To set up Monthly Savings:\n\n1. Open the Jar app\n2. Select **Monthly Savings**\n3. Enter the **amount** you want to save daily\n4. Tap **Proceed**\n5. Select your payment menthod and setup autopay\n\nOnce done, the first debit for your daily savings will happen **within 30 days** of setup. You can see the **schedule** of debit through the following steps:\n\n1. Open your Jar App.\n2. Tap on the **Profile icon** at the top left corner.\n3. Scroll down to the **Jar Gold** section. All active plans will be displayed here, with **Active** highlighted in green.\n4. Tap on the **Active Plan** to view the debit schedule.",
             supportActionable: "In App Redirection",
             faqContent: "Text Suffices",
-            deeplink: "https://www.myjar.app/",
+            deeplink: "https://dl.myjar.app/goldSipV2/DEFAULT/SIP_V2/MONTHLY_SAVINGS",
+          },
+          {
+            id: "first-monthly-savings-debit",
+            question: "When will my first Montly Savings debit be initiated after setup?",
+            answer:
+              "A **savings subscription amount** is immediately cut after successful autopay setup and added to your Jar savings. The next debit will occur within **30 days** of setting up your Monthly Savings.",
+            supportActionable: "Solved by FAQ",
+            faqContent: "Text Suffices",
+          },
+          {
+            id: "monthly-savings-min-max",
+            question: "What is the minimum and maximum amount allowed for Monthly Savings?",
+            answer:
+              "You can start your Weekly Savings with minimum amount of **₹50** and maximum amount of **₹15000**. If you wish to save more, you can save upto **₹1,00,000** manually through Instant Save.",
+            supportActionable: "Solved by FAQ",
+            faqContent: "Text Suffices",
           },
           {
             id: "manage-monthly-savings",
@@ -464,7 +505,7 @@ export const faqData: FAQCategory[] = [
               "To Manage your active savings plan:\n\n1. Open your Jar App.\n2. Tap on the **Profile** icon at the top left corner.\n3. Scroll down to the **Jar Gold** section. All active plans will be displayed here, with **Active** highlighted in green.\n4. Tap on the **Active Plan** to view details such as total savings, subscription amount, and total days invested under the latest plan.\n5. At the bottom, you'll find **Update Savings Plan**.\n6. Tap **Update Savings Plan** to customize your savings plan.",
             supportActionable: "In App Redirection",
             faqContent: "Text Suffices",
-            deeplink: "https://www.myjar.app/",
+            deeplink: "https://dl.myjar.app/goldSipDetails",
           },
           {
             id: "change-monthly-savings-amount",
@@ -481,7 +522,7 @@ export const faqData: FAQCategory[] = [
               "To Pause your active savings plan:\n\n1. Open your Jar App.\n2. Tap on the **Profile** icon at the top left corner.\n3. Scroll down to the **Jar Gold** section. All active plans will be displayed here, with **Active** highlighted in green.\n4. Tap on the **Active Plan** to view details such as total savings, subscription amount, and total days invested under the latest plan.\n5. Scroll down to see the option to increase your savings.\n6. Further down, you'll find **Disable Savings Plan**. Tap on it.\n7. Now Select **Pause** instead. Select the duration and tap **Pause**.",
             supportActionable: "In App Redirection",
             faqContent: "Text Suffices",
-            deeplink: "https://www.myjar.app/",
+            deeplink: "https://dl.myjar.app/goldSipDetails",
           },
           {
             id: "stop-monthly-savings",
@@ -490,7 +531,7 @@ export const faqData: FAQCategory[] = [
               "To Stop your plan:\n\n1. Open your Jar App.\n2. Tap on the **Profile icon** at the top left corner.\n3. Scroll down to the **Jar Gold** section. All active plans will be displayed here, with **Active** highlighted in green.\n4. Tap on the **Active Plan** to view details such as total savings, subscription amount, and total days invested under the latest plan.\n5. Scroll down to see the option to increase your savings.\n6. Further down, you'll find **Disable Savings Plan**. Tap on it.\n7. Now, tap **Diable Savings Plan**.\n\nNote: **Active** will appear only if you have active plan in your account. Incase you want to Stop a **Paused Plan** you will see **Resume**.",
             supportActionable: "In App Redirection",
             faqContent: "Text Suffices",
-            deeplink: "https://www.myjar.app/",
+            deeplink: "https://dl.myjar.app/goldSipDetails",
           },
           {
             id: "monthly-savings-autopay-fails",
@@ -530,7 +571,7 @@ export const faqData: FAQCategory[] = [
               "To purchase digital gold instantly:\n\n1. Open the Jar app\n2. Tap **Save Instantly**\n3. Enter the amount you want to save\n4. Tap **Pay Now** to complete the purchase",
             supportActionable: "In App Redirection",
             faqContent: "Text Suffices",
-            deeplink: "https://www.myjar.app/",
+            deeplink: "https://dl.myjar.app/buyGold",
           },
           {
             id: "instant-saving-min-max",
@@ -561,8 +602,8 @@ export const faqData: FAQCategory[] = [
             answer:
               "You can track your investment value on Jar by viewing the **Locker** on the home screen, which shows the **amount** of 24K gold in your savings and its **total value** in ₹. You can also go to the **Transactions tab**, tap the dropdown icon in the locker, you will see both your **invested amount** and the **current value** of your savings in ₹.",
             supportActionable: "In App Redirection",
-            faqContent: "GIF",
-            deeplink: "https://www.myjar.app/",
+            faqContent: "Text Suffices",
+            deeplink: "https://dl.myjar.app/locker",
           },
           {
             id: "payment-history-investments",
@@ -571,7 +612,7 @@ export const faqData: FAQCategory[] = [
             answer:
               "You can view the complete **payment history** of your investments in the Transactions section available in the bottom navigation bar. You can also use filters on the Transactions screen to find specific transactions types easily.",
             supportActionable: "Solved by FAQ",
-            faqContent: "GIF",
+            faqContent: "Text Suffices",
           },
         ],
       },
@@ -592,10 +633,10 @@ export const faqData: FAQCategory[] = [
             id: "setup-round-off",
             question: "How do I set up Round-Off?",
             answer:
-              "To set up Round Off:\n\n1. Open the **Account** icon on the bottom of the home screen.\n2. Go to the **Settings** tab.\n3. Click **Round-offs** and tap **Proceed**.\n4. Choose how you want to save and tap **Go Ahead**.\n5. Review your Round-Off details, tap **Proceed**, and select a payment method to complete setup.",
+              "To set up Round Off:\n\n1. Open the **Account** icon on the bottom of the home screen.\n2. Go to the **Settings** tab.\n3. Click **Round-offs** and tap **Proceed**.\n4. Choose how you want to save and tap **Go Ahead**.\n5. Review your Round-Off details, tap **Proceed**, and select a payment method to complete setup.\n\n**Note**: RoundOff Feature is only available for Android users.",
             supportActionable: "In App Redirection",
             faqContent: "Text Suffices",
-            deeplink: "https://www.myjar.app/",
+            deeplink: "https://dl.myjar.app/roundOff",
           },
           {
             id: "round-off-min-max",
@@ -613,7 +654,7 @@ export const faqData: FAQCategory[] = [
               "To stop round-off:\n\n1. Open the **Account** icon at the bottom of the screen.\n2. Go to **Settings**.\n3. Tap **Round-off**.\n4. Click **Stop Round-Off**.\n6. Tap **Disable** on the pop-up.",
             supportActionable: "In App Redirection",
             faqContent: "Text Suffices",
-            deeplink: "https://www.myjar.app/",
+            deeplink: "https://dl.myjar.app/roundOffDetails",
           },
           {
             id: "pause-round-off",
@@ -622,7 +663,7 @@ export const faqData: FAQCategory[] = [
               "To stop round-off:\n\n1. Open the **Account** icon at the bottom of the screen.\n2. Go to **Settings**.\n3. Tap **Round-off**.\n4. Click **Stop Round-Off**.\n6. Tap **Pause Instead** on the pop-up.",
             supportActionable: "In App Redirection",
             faqContent: "Text Suffices",
-            deeplink: "https://www.myjar.app/",
+            deeplink: "https://dl.myjar.app/roundOffDetails",
           },
         ],
       },
@@ -676,7 +717,7 @@ export const faqData: FAQCategory[] = [
             id: "live-silver-price",
             question: "Where can I find the live silver price?",
             answer:
-              "The live silver price is displayed at the top right corner of the Silver Savings screen, which you can access from the Jar app home screen.",
+              "To view live silver price:\n\n1. Open the Jar app\n2. Tap on **Profile** icon (top left)\n3. Scroll down to **Jar Silver**\n4. Tap on **Silver Savings**\n5. Silver price will be displayed at the **top right** corner of the **Silver Savings** screen",
             supportActionable: "Solved by FAQ",
             faqContent: "Text Suffices",
           },
@@ -699,9 +740,8 @@ export const faqData: FAQCategory[] = [
             question: "How can I save in Jar Silver?",
             answer:
               "Saving in Jar is simple and flexible. You can save in 999 pure digital silver either manually anytime with Instant Buy, or automatically with Daily Savings. All your savings are securely stored in digital silver, and their value can grow as silver prices increase over time.",
-            supportActionable: "In App Redirection",
+            supportActionable: "Solved by FAQ",
             faqContent: "Text Suffices",
-            deeplink: "https://www.myjar.app/",
           },
           {
             id: "what-is-one-time-savings",
@@ -715,10 +755,9 @@ export const faqData: FAQCategory[] = [
             id: "purchase-silver-manually",
             question: "How can I purchase silver manually on Jar?",
             answer:
-              "To buy silver:\n\n1. Open the Jar app\n2. Tap the Silver Savings card on the home screen\n3. Tap Buy Now\n4. Enter the amount\n5. Tap Continue",
-            supportActionable: "In App Redirection",
+              "To buy silver:\n\n1. Open the Jar app\n2. Tap the **Silver Savings** card on the home screen\n3. Tap **Buy Now**\n4. Enter the **amount**\n5. Tap **Continue**",
+            supportActionable: "Solved by FAQ",
             faqContent: "Text Suffices",
-            deeplink: "https://www.myjar.app/",
           },
           {
             id: "silver-min-max",
@@ -789,29 +828,26 @@ export const faqData: FAQCategory[] = [
             question:
               "Why is my silver purchase pending even after a successful payment?",
             answer:
-              "We apologise for the delay. This can occasionally happen due to a partner-side issue. Don't worry, your money is safe with us.\n\nWe're actively retrying, and your purchase should reflect in the locker within **24–72 hours**. You can also tap **Troubleshoot** to instantly recheck the status.",
+              "We apologise for the delay. This can occasionally happen due to a partner-side issue. Don't worry, your money is safe with us.\n\nWe're actively retrying, and your purchase should reflect in the locker within **24–72 hours**. You can also tap **Check Status** to instantly recheck the status.",
             supportActionable: "Through In App Troubleshooting",
-            faqContent: "GIF",
-            deeplink: "https://www.myjar.app/",
+            faqContent: "Text Suffices",
           },
           {
             id: "silver-purchase-failed",
             question:
               "Why is my silver purchase marked as failed after a successful payment?",
             answer:
-              "Sorry for the confusion, we understand your concern. This may happen due to a temporary partner-side issue. Don't worry, your money is safe with us. We're retrying from our end, and the status should update within **24–72 hours**. You can tap **Troubleshoot** to retry and refresh the status.",
+              "Sorry for the confusion, we understand your concern. This may happen due to a temporary partner-side issue. Don't worry, your money is safe with us. We're retrying from our end, and the status should update within **24–72 hours**. You can tap **Check Status** to retry and refresh the status.",
             supportActionable: "Through In App Troubleshooting",
-            faqContent: "GIF",
-            deeplink: "https://www.myjar.app/",
+            faqContent: "Text Suffices",
           },
           {
             id: "silver-payment-in-progress",
             question: "Why my payment status is in progress?",
             answer:
-              "Sorry for the delay. This is usually due to a temporary issue with your bank. Don't worry, your money is safe. The status will update within **24–72 hours**. You can also tap **Troubleshoot** to instantly recheck the payment status. If it fails, the amount will be refunded automatically.",
+              "Sorry for the delay. This is usually due to a temporary issue with your bank. Don't worry, your money is safe. The status will update within **24–72 hours**. You can also tap **Check Status** to instantly recheck the payment status. If it fails, the amount will be refunded automatically.",
             supportActionable: "Through In App Troubleshooting",
-            faqContent: "GIF",
-            deeplink: "https://www.myjar.app/",
+            faqContent: "Text Suffices",
           },
           {
             id: "silver-payment-failed",
@@ -825,10 +861,9 @@ export const faqData: FAQCategory[] = [
             id: "silver-download-invoice",
             question: "How can I download the invoice for my silver savings and withdrawals?",
             answer:
-              "To download your invoice:\n\n1. Open the Jar app\n2. Tap the Silver Savings card on the home screen\n3. Scroll down to Recent Transactions\n4. Select the transaction you want\n5. Tap Download Invoice",
-            supportActionable: "In App Redirection",
+              "To download your invoice:\n\n1. Open the Jar app\n2. Tap the **Silver Savings** card on the home screen\n3. Scroll down to **Recent Transactions**\n4. Select the **transaction** you want\n5. Tap **Download Invoice**",
+            supportActionable: "Solved by FAQ",
             faqContent: "Text Suffices",
-            deeplink: "https://www.myjar.app/",
           },
         ],
       },
@@ -838,9 +873,9 @@ export const faqData: FAQCategory[] = [
         questions: [
           {
             id: "silver-withdrawal-ways",
-            question: "What are the different ways in which I can withdraw?",
+            question: "What are the different ways in which I can withdraw my silver savings?",
             answer:
-              "There are 3 ways to withdraw your savings:\n\n1. Withdraw savings in your Bank Account. (Note: No Charges are applied)\n2. Use your Jar savings to purchase Gold Coins.\n3. Use your Jar savings to purchase Jewellery through Nek",
+              "You can Withdraw your silver savings directly in your Bank Account. (**Note**: No Charges are applied)",
             supportActionable: "Solved by FAQ",
             faqContent: "Text Suffices",
           },
@@ -848,10 +883,9 @@ export const faqData: FAQCategory[] = [
             id: "silver-withdraw-bank",
             question: "How can I withdraw my savings in my bank account?",
             answer:
-              "To withdraw your savings:\n\n1. Open the Jar app and tap the Silver Savings card on the home screen\n2. Tap Withdraw\n3. Select Withdraw to Bank Account\n4. Enter the amount and tap Proceed\n5. Select the UPI ID where you want to receive the money\n6. Tap Proceed\n\nThe amount will be automatically transferred to your bank account.",
-            supportActionable: "In App Redirection",
+              "To withdraw your savings:\n\n1. Open the Jar app and tap the **Silver Savings** card on the home screen\n2. Tap **Withdraw**\n3. Select **Withdraw to Bank Account**\n4. Enter the amount and tap **Proceed**\n5. Select the UPI ID where you want to receive the money\n6. Tap **Proceed**\n\nThe amount will be automatically transferred to your bank account.",
+            supportActionable: "Solved by FAQ",
             faqContent: "Text Suffices",
-            deeplink: "https://www.myjar.app/",
           },
           {
             id: "silver-withdraw-wait",
@@ -889,20 +923,18 @@ export const faqData: FAQCategory[] = [
             question:
               "Why is my withdrawal still in progress even though the silver has been deducted from my locker?",
             answer:
-              "We apologise for the delay. This can occasionally happen due to server issues with your bank. Don't worry, your money is safe.\n\nWe're actively retrying, and your withdrawn amount should reflect in your bank account within **48-72 hours**. You can also tap **Troubleshoot** to instantly recheck the status.",
+              "We apologise for the delay. This can occasionally happen due to server issues with your bank. Don't worry, your money is safe.\n\nWe're actively retrying, and your withdrawn amount should reflect in your bank account within **48-72 hours**. You can also tap **Check Status** to instantly recheck the status.",
             supportActionable: "Through In App Troubleshooting",
-            faqContent: "GIF",
-            deeplink: "https://www.myjar.app/",
+            faqContent: "Text Suffices",
           },
           {
             id: "silver-withdrawal-time",
             question:
               "How long does it take for my withdrawal to reach a final status?",
             answer:
-              "Withdrawals are usually instant. In rare occassions this can happen due to server issues with your bank. Don't worry, your money is safe.\n\nWe're actively retrying, and your withdrawn amount should reflect in your bank account within **48-72 hours**. You can also tap **Troubleshoot** to instantly recheck the status.",
+              "Withdrawals are usually instant. In rare occassions this can happen due to server issues with your bank. Don't worry, your money is safe.\n\nWe're actively retrying, and your withdrawn amount should reflect in your bank account within **48-72 hours**. You can also tap **Check Status** to instantly recheck the status.",
             supportActionable: "Through In App Troubleshooting",
-            faqContent: "GIF",
-            deeplink: "https://www.myjar.app/",
+            faqContent: "Text Suffices",
           },
           {
             id: "silver-withdrawal-failed",
@@ -911,8 +943,7 @@ export const faqData: FAQCategory[] = [
             answer:
               "This may be due to:\n\n1. Temporary bank server issues\n2. An invalid UPI ID\n3. A closed or inactive bank account\n\nIf the **issue persists**, please try again or use a different UPI ID.",
             supportActionable: "Through In App Troubleshooting",
-            faqContent: "GIF",
-            deeplink: "https://www.myjar.app/",
+            faqContent: "Text Suffices",
           },
         ],
       },
@@ -930,35 +961,34 @@ export const faqData: FAQCategory[] = [
         questions: [
           {
             id: "why-kyc",
-            question: "Why should I do KYC/ID verification? Why is it necessary?",
+            question: "Why should I do KYC or ID verification? Why is it necessary?",
             answer:
-              "KYC helps keep your **account** and **savings secure**. It allows us to verify your identity, prevent fraud, and protect your funds.\n\nCompleting KYC allows you to **withdraw more than ₹30** at a time. Additionally, with **PAN KYC**, you can save beyond **₹1.5 lakh** in a financial year.",
+              "**Identity Verification** helps keep your **Jar account** and **savings secure**. It allows us to verify your identity, prevent fraud, and protect your funds.\n\nCompleting Identity Verification allows you to **withdraw more than ₹20** at a time. Additionally, with **PAN KYC**, you can save beyond **₹1,50,000 lakh** in a financial year.",
             supportActionable: "Solved by FAQ",
             faqContent: "Text Suffices",
           },
           {
             id: "where-start-kyc",
-            question: "From where can I start doing my KYC/ID verification?",
+            question: "From where can I start doing my KYC or ID verification?",
             answer:
-              "To start your KYC:\n\n1. Open the Jar app\n2. Tap the **Profile** icon (top left)\n3. Tap on your **Profile**\n4. Next to **KYC Verification**, tap **Not Verified**\n5. Enter your **PAN** details and tap **Verify**\n\nIf you **don't** have your PAN:\n6. Tap **Verify another way**\n7. Choose **Aadhaar verification**\n8. Upload a clear photo of your **Aadhaar card** (from **camera** or **gallery**)\n9. Tap **Upload Photo**\n\n**Note:** Verification is usually completed within **60 seconds** if all details are clear.",
+              "To start your KYC:\n\n1. Open the Jar app\n2. Tap the **Profile** icon (top left)\n3. Tap on your **Profile**\n4. Next to **KYC Verification**, tap **Not Verified**\n5. Enter your **PAN** details and tap **Verify**\n\nIf you **don't** have your **PAN**:\n6. Tap **Verify another way/change verification mode**\n7. Choose **Aadhaar verification**\n8. Upload a clear photo of your **Aadhaar card** (from **camera** or **gallery**)\n9. Tap **Upload Photo**\n\n**Note:** Verification is usually done immediately if all details are clear.",
             supportActionable: "In App Redirection",
             faqContent: "Text Suffices",
-            deeplink: "https://www.myjar.app/",
+            deeplink: "https://dl.myjar.app/kycVerification",
           },
           {
             id: "kyc-status",
             question: "Where can I see my KYC Status?",
             answer:
               "To see your KYC status:\n\n1. Open the Jar app\n2. Tap the **Profile** icon (top left)\n3. Tap on your **Profile**\n4. You will be able to see KYC status next to **KYC Verification**\n\nIt will be **Verified** if KYC is done, **Not verified** if not done.",
-            supportActionable: "In App Redirection",
+            supportActionable: "Solved by FAQ",
             faqContent: "Text Suffices",
-            deeplink: "https://www.myjar.app/",
           },
           {
             id: "pan-different-account",
             question: "Why can't I use my PAN card to verify a different account?",
             answer:
-              "A PAN card can be linked to **only one** Jar account for KYC verification. If your PAN is already used on another account, it cannot be used again.\n\nYou can try verifying using your Aadhaar card or use a different PAN (if applicable).",
+              "A PAN card can be linked to **only two** Jar account for KYC verification. If your PAN is already used on 2 account, it cannot be used again.\n\nYou can try verifying using your Aadhaar card or use a different PAN (if applicable).",
             supportActionable: "Solved by FAQ",
             faqContent: "Text Suffices",
           },
@@ -971,24 +1001,24 @@ export const faqData: FAQCategory[] = [
           {
             id: "purchase-without-kyc",
             question:
-              "Can I purchase digital gold/silver without doing KYC/ID verification?",
+              "Can I purchase digital gold or silver without doing KYC or ID verification?",
             answer:
-              "**Yes**, you can buy digital gold/silver without KYC. However, to withdraw **more than ₹30** in one go, completing KYC is required.",
+              "You can buy digital gold without KYC. However, to withdraw **more than ₹20** in one go, completing KYC is required.\n\nTo save in digital silver you need to complete your KYC only then you will be able to view **Jar Silver** on the app.",
             supportActionable: "Solved by FAQ",
             faqContent: "Text Suffices",
           },
           {
             id: "withdraw-without-kyc",
             question:
-              "Can I withdraw my digital gold/silver without doing KYC/ID verification?",
+              "Can I withdraw my digital gold or silver without doing KYC or ID verification?",
             answer:
-              "Without KYC, withdrawals are **limited** to **only ₹30** . To withdraw higher amounts, you need to complete KYC.",
+              "Without KYC, withdrawals are **limited** to **only ₹20** . To withdraw higher amounts, you need to complete KYC.",
             supportActionable: "Solved by FAQ",
             faqContent: "Text Suffices",
           },
           {
             id: "1.5-lakh-asked-again",
-            question: "I have ₹1.5 lakh in savings and I am being asked for KYC again. Why?",
+            question: "I have ₹1,50,000 lakh in savings and have already completed ID verification. Why am I being asked to do it again?",
             answer:
               "This is because you have only completed **Aadhaar verification**. To continue saving beyond this limit, **PAN verification** is required as per **government regulatory guidelines.** Please complete PAN verification to keep saving without interruptions.",
             supportActionable: "Solved by FAQ",
@@ -998,7 +1028,7 @@ export const faqData: FAQCategory[] = [
             id: "savings-plan-paused-after-kyc",
             question: "My savings plan is paused even after completing KYC. Why?",
             answer:
-              "This is because you have only completed **Aadhaar verification**. To continue saving beyond ₹1.5 lakh, **PAN verification** is required as per **government regulatory guidelines.** Please complete PAN verification to keep saving without interruptions.",
+              "This is because you have only completed **Aadhaar verification**. To continue saving beyond **₹1,50,000 lakh**, **PAN verification** is required as per **government regulatory guidelines.** Please complete PAN verification to keep saving without interruptions.",
             supportActionable: "Solved by FAQ",
             faqContent: "Text Suffices",
           },
@@ -1042,18 +1072,18 @@ export const faqData: FAQCategory[] = [
         questions: [
           {
             id: "kyc-failing-multiple-attempts",
-            question: "Why is my KYC/ID verification failing even after multiple attempts?",
+            question: "Why is my KYC or ID verification failing even after multiple attempts?",
             answer:
-              "This may happen if:\n\n1. The document or selfie image is unclear\n2. The selfie does not match the document\n3. Incorrect or someone else's document is uploaded\n\nPlease upload **clear** and **correct** details. If the issue persists, tap **Contact Jar Support** or write to **voc@changejar.in**.",
+              "This may happen if:\n\n1. The document is unclear\n2. Incorrect or someone else's document is uploaded, leading to name mismatch\n3. Name mismatch between KYC documents and Primary VPA\n4. Technical Issues\n\nPlease upload **clear** and **correct** details. If the issue persists, tap **Contact Jar Support** or write to **voc@changejar.in**.",
             supportActionable: "Support Required",
             faqContent: "Text Suffices",
           },
           {
             id: "kyc-stuck-pending",
             question:
-              "My KYC/ID verification has been stuck in pending for more than 24 hours. What should I do?",
+              "My KYC or ID verification has been stuck in pending for more than 24 hours. What should I do?",
             answer:
-              "Delays can happen due to:\n\n1. Unclear document or selfie\n2. Mismatch between document and selfie\n3. Incorrect or incomplete submission\n\nPlease wait or tap **Contact Jar Support** or write to **voc@changejar.in** if it takes longer than expected.",
+              "This may happen if:\n\n1. The KYC document image is unclear\n2. Incorrect or someone else's document is uploaded, leading to name mismatch\n3. Name mismatch between KYC documents and Primary VPA\n4. Technical Issues\n\nPlease upload **clear** and **correct** details. If the issue persists, tap **Contact Jar Support** or write to **voc@changejar.in**.",
             supportActionable: "Support Required",
             faqContent: "Text Suffices",
             comments: "Support - manually and approve",
@@ -1065,18 +1095,9 @@ export const faqData: FAQCategory[] = [
         name: "Post KYC Success",
         questions: [
           {
-            id: "unable-add-vpa-after-kyc",
-            question:
-              "After completing my KYC/ID verification, I am unable to added new VPA. Why?",
-            answer:
-              "This could be due to a name mismatch or verification issue. Please tap **Contact Jar Support** or write to **voc@changejar.in** for help.",
-            supportActionable: "Support Required",
-            faqContent: "Text Suffices",
-          },
-          {
             id: "redo-kyc-change-name",
             question:
-              "Can I redo KYC/ID verification? I want to change my name on Invoice?",
+              "Can I redo KYC or ID verification? I want to change my name on Invoice?",
             answer:
               "KYC **cannot** be redone once completed. For more details please tap **Contact Jar Support** or write to **voc@changejar.in**.",
             supportActionable: "Solved by FAQ",
@@ -1100,7 +1121,7 @@ export const faqData: FAQCategory[] = [
             id: "what-is-primary-upi",
             question: "What is a Primary UPI ID on Jar?",
             answer:
-              "Your **Primary UPI ID** is the one you used to make your **first savings** on the Jar app.\n\nThe **name** linked to this UPI ID is used to verify any additional UPI IDs you add. This helps ensure that only you can make transactions on your account and keeps your savings secure.",
+              "Your **Primary UPI ID** is the one you used to make your **first savings** on the Jar app.\n\nThe **name** linked to this UPI ID is used to verify any new UPI IDs you add. This helps ensure that only you can withdraw your savings from your jar account and keeps your savings secure.",
             supportActionable: "Solved by FAQ",
             faqContent: "Text Suffices",
           },
@@ -1108,24 +1129,16 @@ export const faqData: FAQCategory[] = [
             id: "check-primary-upi",
             question: "Where can I check my Primary UPI ID?",
             answer:
-              "To view your Primary UPI ID -\n\n1. Open Jar App\n2. Tap on the Profile (top left)\n3. Tap on your Name\n4. Tap Manage UPI IDs\n5. The First UPI ID you see in the Saved UPI ID's list is the Primary UPI ID\n\n**Note:** You can delete the other UPI IDs , but the Primary UPI ID can never be deleted",
+              "To view your Primary UPI ID -\n\n1. Open **Jar App**\n2. Tap on the **Profile** (top left)\n3. Tap on your **Name**\n4. Tap **Manage UPI IDs**\n5. The First UPI ID you see in the **Saved UPI ID's** list is the Primary UPI ID\n\n**Note:** You can delete the other UPI IDs, but the Primary UPI ID cannot be deleted",
             supportActionable: "In App Redirection",
             faqContent: "Text Suffices",
-            deeplink: "https://www.myjar.app/",
+            deeplink: "https://dl.myjar.app/profile",
           },
           {
             id: "change-primary-upi",
             question: "Can I change my Primary UPI ID?",
             answer:
-              "No, your Primary UPI ID **cannot** be changed once it is set.\n\nHowever, in special cases, such as changes in bank account name, separation of joint accounts, or other valid circumstances. you can contact Jar Support to request an update to the name linked to your Primary UPI ID.\n\nOnce the name is updated in our system, you will be able to add new UPI IDs that match the updated name.\n\n**Note:** You may be required to submit valid supporting documents for verification.\n\nTap **Contact Jar Support** for further assistance or write to **voc@changejar.in**.",
-            supportActionable: "Support Required",
-            faqContent: "Text Suffices",
-          },
-          {
-            id: "documents-for-name-update",
-            question: "What documents are need to update the Name linked to my Primary VPA?",
-            answer:
-              "To process a name update request, we may require the following documents and checks:\n\n1. **Transaction Verification** - We verify past transactions made using your UPI ID to ensure they align with the requested name change.\n2. **Identity Proof** - Valid government ID proof such as: Aadhaar, PAN. The name on the document should match the requested name.\n3. **Bank Statement** - A recent bank statement showing transactions made using the UPI ID, especially in case of any name mismatch.\n4. **Additional Documents** (if applicable) - Depending on your situation, you may be asked to provide:\n - User's death: Death certificate\n - Closed bank account: Bank-issued closure proof\n - Relationship-based requests (e.g., father–son, spouses): ID proofs of both individuals\n - Separation of joint accounts: Documents confirming the account change\n - Separated couples: Supporting documents confirming separation\n\nThis process is designed to ensure strong security, so only you can access and use your savings.",
+              "No, your Primary UPI ID **cannot** be changed once it is set. For more details please contact us at **voc@changejar.in**.",
             supportActionable: "Support Required",
             faqContent: "Text Suffices",
           },
@@ -1133,7 +1146,7 @@ export const faqData: FAQCategory[] = [
             id: "unable-delete-primary-upi",
             question: "Why am I unable to delete my Primary UPI ID?",
             answer:
-              "Your Primary UPI ID **cannot** be deleted. However, in special cases, such as a change in bank account name, separation of joint accounts, or other valid circumstances, you can contact Jar Support to request an **update** to the **name linked** to your Primary UPI ID.",
+              "Your Primary UPI ID **cannot** be deleted. However, in special cases, such as a change in bank account name, separation of joint accounts, or other valid circumstances, you can contact Jar Support to **add new UPI ID**. Please tap **Conatct Jar Support** or write to **voc@changejar.in**.",
             supportActionable: "Support Required",
             faqContent: "Text Suffices",
           },
@@ -1142,7 +1155,7 @@ export const faqData: FAQCategory[] = [
             question:
               "What should I do if the Primary UPI ID shown on my account is not recognized by me?",
             answer:
-              "If you don't recognize the **Primary UPI ID** on your account, please tap **Conatct Jar Support** immediately or write to **voc@changejar.in**. This may indicate unauthorized activity, and our team will help secure your account and investigate the issue.",
+              "If you don't recognize the **Primary UPI ID** on your account, please tap **Conatct Jar Support** immediately or write to **voc@changejar.in**.",
             supportActionable: "Support Required",
             faqContent: "Text Suffices",
             comments: "Report Fraud Flow",
@@ -1168,20 +1181,20 @@ export const faqData: FAQCategory[] = [
             question:
               "Where can I view all the UPI IDs linked to my Jar account?",
             answer:
-              "To view all the UPI IDs linked to your account -\n\n1. Open Jar App\n2. Tap on the Profile (top left)\n3. Tap on your Name\n4. Tap Manage UPI IDs\n5. You will see all the UPI IDs linked to your account\n\n**Note:** You can delete the other UPI IDs , but the Primary UPI ID can never be deleted",
+              "To view all the UPI IDs linked to your account -\n\n1. Open **Jar App**\n2. Tap on the **Profile** (top left)\n3. Tap on your **Name**\n4. Tap **Manage UPI IDs**\n5. You will see all the UPI IDs linked to your account\n\n**Note:** You can delete the other UPI IDs, but the Primary UPI ID can never be deleted",
             supportActionable: "In App Redirection",
             faqContent: "Text Suffices",
-            deeplink: "https://www.myjar.app/",
+            deeplink: "https://dl.myjar.app/profile",
           },
           {
             id: "add-additional-upi",
             question:
               "Where can I add additional UPI ids to my Jar account?",
             answer:
-              "To add a new UPI ID to your account -\n\n1. Open Jar App\n2. Tap on the Profile (top left)\n3. Tap on your Name\n4. Tap Manage UPI IDs\n5. Tap Add a new UPI ID",
+              "For users who **signed up before 17th November 2025**, you can add a new UPI ID to your account by following these steps:\n\n1. Open **Jar App**\n2. Tap on the **Profile** (top left)\n3. Tap on your **Name**\n4. Tap **Manage UPI IDs**\n5. Tap **Add a new UPI ID**\n\nFor users who **signed up after 17th November 2025**, you will need to make an Instant Save purchase using the UPI ID you want to add to your Jar account. Once the payment is completed successfully, the UPI ID will be added automatically.\n\nYou will be able to view the added UPI ID in the **Manage UPI IDs** section of the Jar App.",
             supportActionable: "In App Redirection",
             faqContent: "Text Suffices",
-            deeplink: "https://www.myjar.app/",
+            deeplink: "https://dl.myjar.app/profile",
           },
           {
             id: "delete-non-primary-upi",
@@ -1220,7 +1233,7 @@ export const faqData: FAQCategory[] = [
             question:
               "Why am I seeing a name mismatch error while adding a new UPI ID?",
             answer:
-              "This happens because the name on the UPI ID you're trying to add doesn't match with the name linked to your primary UPI ID on Jar. For security reasons and fraud prevention, we only allow UPI IDs that belong to the same account holder.\n\nIf you believe this is an error or need further assistance, tap on **Contact Jar Support**.",
+              "This happens because the name on the UPI ID you're trying to add doesn't match with the name linked to your primary UPI ID on Jar. For security reasons and fraud prevention, we only allow UPI IDs that belong to the same account holder.\n\nIf you believe this is an error or need further assistance, tap on **Contact Jar Support** or write to **voc@changejar.in**.",
             supportActionable: "Support Required",
             faqContent: "Text Suffices",
           },
@@ -1229,8 +1242,8 @@ export const faqData: FAQCategory[] = [
             question:
               "When can I request to add a UPI ID that does not match the name on my Primary UPI ID or does not belong to me?",
             answer:
-              "In general, Jar only allows UPI IDs that belong to the same account holder for security reasons. However, exceptions can be requested in specific use cases, such as:\n\n**Example Scenarios:**\n\n1. Parent - Child: Primary VPA in the parent's name, new VPA in the child's name.\n2. Husband - Wife: Primary VPA in the husband's name, new VPA in the wife's name.\n3. Death Case: Primary VPA holder is deceased.\n4. Different Name Formats - Minor variations like \"A Rahul\" vs \"Anurag Rahul.\"\n5. Used Business Account First - First VPA added was a business UPI ID.\n\nIf your case falls under one of these scenarios, you can request support to add the new UPI ID.\n\n**Note:** Supporting proofs will be required to allow additon of new UPI ID",
-            supportActionable: "Solved by FAQ",
+              "In general, Jar only allows UPI IDs that belong to the same account holder for security reasons. However, exceptions can be requested in specific use cases, such as:\n\n**Example Scenarios:**\n\n1. Parent - Child: Primary VPA in the parent's name, new VPA in the child's name.\n2. Husband - Wife: Primary VPA in the husband's name, new VPA in the wife's name.\n3. Death Case: Primary VPA holder is deceased.\n4. Different Name Formats - Minor variations like \"A Rahul\" vs \"Anurag Rahul.\"\n5. Used Business Account First - First VPA added was a business UPI ID.\n6. Marriage - Name change post marriage.\n\nIf your case falls under one of these scenarios, you can request support to add the new UPI ID.\n\n**Note:** Supporting proofs will be required to allow addition of new UPI ID",
+            supportActionable: "Through In App Troubleshooting",
             faqContent: "Text Suffices",
           },
           {
@@ -1238,8 +1251,8 @@ export const faqData: FAQCategory[] = [
             question:
               "What documents are required to add a UPI ID that does not match the name on my Primary UPI ID?",
             answer:
-              "Depending on your situation, the following requirements apply:\n\n1. Death Case: A valid death certificate of the primary VPA holder is mandatory.\n2. Business to Personal: You must provide bank proof showing ownership of the account.\n3. Divorce Case: Legal documentation proving the divorce is required.\n\n**Important:** Additionally, **PAN or Aadhaar** card proof of the person whose UPI ID is to be added is required. Ensure that the name on the government document submitted as proof matches the UPI ID name exactly.\n\nAfter preparing these documents, tap **Contact Jar Support**.",
-            supportActionable: "Solved by FAQ",
+              "Depending on your situation, the following requirements apply:\n\n1. **Death Case**: A valid death certificate of the primary VPA holder is mandatory.\n2. **Business to Personal**: You must provide bank proof showing ownership of the account and GST certificate.\n3. **Divorce Case**: Legal documentation proving the divorce is required.\n4. **Marriage**: Marriage certificate and Updated Government Document as proof is mandatory.\n\n**Important:** Additionally, **PAN or Aadhaar** card proof of the person whose UPI ID is to be added is required. Ensure that the name on the government document submitted as proof matches the UPI ID name exactly.\n\nAfter preparing these documents, tap **Contact Jar Support**.",
+            supportActionable: "Through In App Troubleshooting",
             faqContent: "Text Suffices",
           },
           {
@@ -1247,7 +1260,7 @@ export const faqData: FAQCategory[] = [
             question: "How can I raise a request to add or update such a UPI ID?",
             answer:
               "Once you have all the requested dicuments handy, you can contact Jar's support team, by tapping **Contact Jar Support** or email us at **voc@changejar.in**.",
-            supportActionable: "Support Required",
+            supportActionable: "Through In App Troubleshooting",
             faqContent: "Text Suffices",
             comments: "72 hours TAT",
           },
@@ -1279,20 +1292,18 @@ export const faqData: FAQCategory[] = [
             question:
               "Why is my gold purchase still pending even though the payment was successful?",
             answer:
-              "We apologise for the delay. This can occasionally happen due to a partner-side issue. Don't worry, your money is safe with us.\n\nWe're actively retrying, and your purchase should reflect in the locker within **24–72 hours**. You can also tap **Troubleshoot** to instantly recheck the status.",
+              "We apologise for the delay. This can occasionally happen due to a partner-side issue. Don't worry, your money is safe with us.\n\nWe're actively retrying, and your purchase should reflect in the locker within **24–72 hours**. You can also tap **Check Status** to instantly recheck the status.",
             supportActionable: "Through In App Troubleshooting",
-            faqContent: "Video",
-            deeplink: "https://www.myjar.app/",
+            faqContent: "Text Suffices",
           },
           {
             id: "gold-purchase-failed",
             question:
               "Why is my gold purchase marked as failed after a successful payment?",
             answer:
-              "Sorry for the confusion, we understand your concern. This may happen due to a temporary partner-side issue. Don't worry, your money is safe with us. We're retrying from our end, and the status should update within **24–72 hours**. You can tap **Troubleshoot** to retry and refresh the status.",
+              "Sorry for the confusion, we understand your concern. This may happen due to a temporary partner-side issue. Don't worry, your money is safe with us. We're retrying from our end, and the status should update within **24–72 hours**. You can tap **Check Status** to retry and refresh the status.",
             supportActionable: "Through In App Troubleshooting",
-            faqContent: "Video",
-            deeplink: "https://www.myjar.app/",
+            faqContent: "Text Suffices",
           },
           {
             id: "unknown-gold-purchases",
@@ -1307,20 +1318,18 @@ export const faqData: FAQCategory[] = [
             id: "payment-in-progress",
             question: "Why is my payment status showing as 'In Progress'?",
             answer:
-              "Sorry for the delay. This is usually due to a temporary issue with your bank. Don't worry, your money is safe. The status will update within **24–72 hours**. You can also tap **Troubleshoot** to instantly recheck the payment status. If it fails, the amount will be refunded automatically.",
+              "Sorry for the delay. This is usually due to a temporary issue with your bank. Don't worry, your money is safe. The status will update within **24–72 hours**. You can also tap **Check Status** to instantly recheck the payment status. If it fails, the amount will be refunded automatically.",
             supportActionable: "Through In App Troubleshooting",
-            faqContent: "Video",
-            deeplink: "https://www.myjar.app/",
+            faqContent: "Text Suffices",
           },
           {
             id: "payment-status-update-time",
             question:
               "How long does it take for a payment status to update to 'Success' or 'Failed'?",
             answer:
-              "We understand the wait can be frustrating. Payment status usually updates within **24–72 hours** due to bank or processing delays.\n\nYou can tap **Troubleshoot** anytime to get the latest status instantly.",
+              "We understand the wait can be frustrating. Payment status usually updates within **24–72 hours** due to bank or processing delays.\n\nYou can tap **Check Status** anytime to get the latest status instantly.",
             supportActionable: "Through In App Troubleshooting",
-            faqContent: "Video",
-            deeplink: "https://www.myjar.app/",
+            faqContent: "Text Suffices",
           },
           {
             id: "payment-status-failed",
@@ -1342,8 +1351,8 @@ export const faqData: FAQCategory[] = [
             answer:
               "To view your payment details:\n\n1. Open the Jar app\n2. Tap **Transactions** on the bottom navigation bar\n3. Apply **filters** based on transaction status, type, and date\n4. Select the transaction you want to view\n\n**Note:** You'll be able to see the **Transaction status** and **Order details**. You can also download the **invoice** by tapping **Invoice**.",
             supportActionable: "In App Redirection",
-            faqContent: "GIF",
-            deeplink: "https://www.myjar.app/",
+            faqContent: "Text Suffices",
+            deeplink: "https://dl.myjar.app/transactions",
           },
           {
             id: "find-invoice",
@@ -1351,8 +1360,8 @@ export const faqData: FAQCategory[] = [
             answer:
               "To download your invoice:\n\n1. Open the Jar app\n2. Tap **Transactions** on the bottom navigation bar\n3. Select the transaction\n4. Tap **Invoice** to download it\n\n**Note:** You can also use filters on the Transactions screen to find specific transactions easily.",
             supportActionable: "In App Redirection",
-            faqContent: "GIF",
-            deeplink: "https://www.myjar.app/",
+            faqContent: "Text Suffices",
+            deeplink: "https://dl.myjar.app/transactions",
           },
         ],
       },
@@ -1366,8 +1375,8 @@ export const faqData: FAQCategory[] = [
             answer:
               "To download your account statement:\n\n1. Open the Jar app\n2. Tap **Transactions** on the bottom navigation bar\n3. Tap **Statement** (below the Locker)\n4. Select the **date range**\n5. Tap **Generate Statement**\n\nOnce generated, you can find it under **Previous Reports**. Tap the statement to open the PDF and download it.",
             supportActionable: "In App Redirection",
-            faqContent: "GIF",
-            deeplink: "https://www.myjar.app/",
+            faqContent: "Text Suffices",
+            deeplink: "https://dl.myjar.app/transactions",
           },
           {
             id: "statement-generation-time",
@@ -1375,9 +1384,9 @@ export const faqData: FAQCategory[] = [
               "How long does it take for an account statement to be generated?",
             answer:
               "Account statements are generated in real time. Once requested, you can view them immediately under the **Previous Reports** section.",
-            supportActionable: "Solved by FAQ",
+            supportActionable: "In App Redirection",
             faqContent: "Text Suffices",
-            deeplink: "https://www.myjar.app/",
+            deeplink: "https://dl.myjar.app/transactions",
           },
           {
             id: "view-previous-statements",
@@ -1394,7 +1403,7 @@ export const faqData: FAQCategory[] = [
   },
   {
     id: "autopay-subscription",
-    faqCategory: "AutoPay/ Subscription",
+    faqCategory: "AutoPay/Subscription",
     faqPageHeader: "Managing your subscriptions",
     icon: "🔄",
     subcategories: [
@@ -1413,22 +1422,22 @@ export const faqData: FAQCategory[] = [
           {
             id: "see-savings-plans",
             question:
-              "Where can I see the Saving Plan I have opted for on Jar?",
+              "Where can I see the saving plans I have opted for on Jar?",
             answer:
-              "To view your active savings plans:\n\n1. Open your Jar App\n2. Scroll down to the **Gold Saving Plans** section\n\n**Note:** This section appears only if you have active plans in your account.\n\nHere, you can see the **savings plans** you are **enrolled in** and the **amount** you are investing regularly. You can also **increase** your savings by **updating** the investment amount according to your preference through this section.",
+              "To view your active saving plans:\n\n1. Open your Jar App\n2. Scroll down to the **Gold Saving Plans** section\n\n**Note:** This section appears only if you have active plans in your account.\n\nHere, you can **see** the **saving plans** you are **enrolled in** and the **amount** you are investing regularly. You can also **increase** your savings by **updating** the investment amount according to your preference through this section.",
             supportActionable: "In App Redirection",
-            faqContent: "GIF",
-            deeplink: "https://www.myjar.app/",
+            faqContent: "Text Suffices",
+            deeplink: "https://dl.myjar.app/HomeScreenTab",
           },
           {
             id: "manage-savings-plans",
             question:
-              "How can I manage the Saving Plan I have active on Jar?",
+              "How can I manage the saving plans I have active on Jar?",
             answer:
               "To manage your active plans:\n\n1. Open your Jar App.\n2. Tap on the **Profile** icon at the top left corner.\n3. Scroll down to the **Jar Gold** section. All active plans will be displayed here, with **Active** highlighted in **green**.\n4. Tap on the Active Plan to view details such as total savings, subscription amount, and total days invested under the latest plan.\n5. Scroll down to see the option to increase your savings.\n6. Further down, you'll find **Manage Savings**.\n7. Tap Manage Savings to **Pause** or **Stop** your plan as needed.\n\n**Note:** **Active** will appear only if you have active plan in your account.",
             supportActionable: "In App Redirection",
-            faqContent: "Video",
-            deeplink: "https://www.myjar.app/",
+            faqContent: "Text Suffices",
+            deeplink: "https://dl.myjar.app/dailySavingSettings",
           },
         ],
       },
@@ -1443,7 +1452,7 @@ export const faqData: FAQCategory[] = [
               "To Pause your active plan:\n\n1. Open your Jar App.\n2. Tap on the **Profile** icon at the top left corner.\n3. Scroll down to the **Jar Gold** section. All active plans will be displayed here, with **Active** highlighted in green.\n4. Tap on the Active Plan to view details such as total savings, subscription amount, and total days invested under the latest plan.\n5. Scroll down to see the option to increase your savings.\n6. Further down, you'll find **Manage Savings**.\n7. Tap Manage Savings and tap **Pause** to pause your plan.\n8. Enter the days for which you want to Pause your plan.\n\n**Note:** Active will appear only if you have active plan in your account.",
             supportActionable: "In App Redirection",
             faqContent: "Text Suffices",
-            deeplink: "https://www.myjar.app/",
+            deeplink: "https://dl.myjar.app/goldSipDetails",
           },
           {
             id: "why-not-pause",
@@ -1466,7 +1475,7 @@ export const faqData: FAQCategory[] = [
               "To Resume your Paused plan:\n\n1. Open your Jar App.\n2. Tap on the **Profile** icon at the top left corner.\n3. Scroll down to the **Jar Gold** section. All Resumed plans will be displayed here, with **RESUME** highlighted.\n4. Tap on the **Resume** Plan to view details such as total savings, subscription amount, and total days invested under the latest plan.\n5. Scroll down to see **Manage Savings**.\n6. Tap **Manage Savings** and tap **Resume**. Your plan will be resumed.\n\n**Note:** Resume will appear only if you have **Resumed** plan in your account.",
             supportActionable: "In App Redirection",
             faqContent: "Text Suffices",
-            deeplink: "https://www.myjar.app/",
+            deeplink: "https://dl.myjar.app/goldSipDetails",
           },
         ],
       },
@@ -1481,7 +1490,7 @@ export const faqData: FAQCategory[] = [
               "To Stop your plan:\n\n1. Open your Jar App.\n2. Tap on the **Profile icon** at the top left corner.\n3. Scroll down to the **Jar Gold** section. All active plans will be displayed here, with **Active** highlighted in green.\n4. Tap on the **Active Plan** to view details such as total savings, subscription amount, and total days invested under the latest plan.\n5. Scroll down to see the option to increase your savings.\n6. Further down, you'll find **Manage Savings**.\n7. Tap **Manage Savings** and tap **Stop** to Stop your plan.\n8. Confirm by tapping on **Stop Savings**.\n\nNote: **Active** will appear only if you have active plan in your account. Incase you want to Stop a **Paused Plan** you will see **Resume**.",
             supportActionable: "In App Redirection",
             faqContent: "Text Suffices",
-            deeplink: "https://www.myjar.app/",
+            deeplink: "https://dl.myjar.app/goldSipDetails",
           },
           {
             id: "why-not-stop",
@@ -1524,11 +1533,12 @@ export const faqData: FAQCategory[] = [
           {
             id: "purchase-jewellery-coins",
             question:
-              "How can I use your Jar savings to purchase Jewellery/Gold Coins?",
+              "How can I use your Jar savings to purchase Jewellery or Gold Coins?",
             answer:
-              "To withdraw your savings:\n\n1. Open the Jar app\n2. Tap **Withdraw** on your Jar Locker\n3. Select **24K Standard Gold Coin / Exclusive Silver Jwellery**\n4. Make a selection and during **checkout**, Use your **Jar Savings** for making payment\n\nYou Jar savings will be used for the order.\n\nNote: These options will be enabled only if you have Jar savings of **0.1g or more**. You can track your purchase in the Transactions section.\n\nTo view the Nek transactions:\n\n1. Open the Jar app\n2. Tap **Transactions** on the bottom navigation bar\n3. Tap **Filter**\n4. Select **Withdrawal** under **Transaction Type**\n5. You will see **Reedeemed on Nek** Transactions\n\nTap any transaction to view details of the payment and order.",
-            supportActionable: "Solved by FAQ",
+              "To withdraw your savings:\n\n1. Open the Jar app\n2. Tap **Withdraw** on your Jar Locker\n3. Select **24K Standard Gold Coin** or **Exclusive Silver Jwellery**\n4. Make a selection and during **checkout**, Use your **Jar Savings** for making payment\n\nYou Jar savings will be used for the order.\n\n**Note:** These options will be enabled only if you have Jar savings of **0.1g or more**. You can track your purchase in the Transactions section.\n\nTo view the Nek transactions:\n\n1. Open the Jar app\n2. Tap **Transactions** on the bottom navigation bar\n3. Tap **Filter**\n4. Select **Withdrawal** under **Transaction Type**\n5. You will see **Reedeemed on Nek** Transactions\n\nTap any transaction to view details of the payment and order.",
+            supportActionable: "In App Redirection",
             faqContent: "Text Suffices",
+            deeplink: "https://dl.myjar.app/withdrawalScreen",
           },
           {
             id: "withdrawal-wait-time",
@@ -1585,17 +1595,16 @@ export const faqData: FAQCategory[] = [
             question:
               "Why is my withdrawal still in progress even though the gold has already been deducted from my locker?",
             answer:
-              "We apologise for the delay. This can occasionally happen due to server issues with your bank. Don't worry, your money is safe.\n\nWe're actively retrying, and your withdrawn amount should reflect in your bank account within **24 hours**. You can also tap **Troubleshoot** to instantly recheck the status.\n\nIf your bank is unable to process the payment within 24 hours, we will reverse the withdrawn quantity back to your Jar savings.",
+              "We apologise for the delay. This can occasionally happen due to server issues with your bank. Don't worry, your money is safe.\n\nWe're actively retrying, and your withdrawn amount should reflect in your bank account within **24 hours**. You can also tap **Check Status** to instantly recheck the status.\n\nIf your bank is unable to process the payment within 24 hours, we will reverse the withdrawn quantity back to your Jar savings.",
             supportActionable: "Through In App Troubleshooting",
-            faqContent: "Video",
-            deeplink: "https://www.myjar.app/",
+            faqContent: "Text Suffices",
           },
           {
             id: "gold-withdrawal-processing-time",
             question:
               "How long does it take for a withdrawal request to be processed and reach a final status?",
             answer:
-              "Withdrawals are usually instant. In rare occassions this can happen due to server issues with your bank. Don't worry, your money is safe. We're actively retrying, and your withdrawn amount should reflect in your bank account within **24 hours**. You can also tap **Troubleshoot** to instantly recheck the status.\n\nIf your bank is unable to process the payment within 24 hours, we will reverse the withdrawn quantity back to your Jar savings.",
+              "Withdrawals are usually instant. In rare occassions this can happen due to server issues with your bank. Don't worry, your money is safe. We're actively retrying, and your withdrawn amount should reflect in your bank account within **24 hours**. You can also tap **Check Status** to instantly recheck the status.\n\nIf your bank is unable to process the payment within 24 hours, we will reverse the withdrawn quantity back to your Jar savings.",
             supportActionable: "Solved by FAQ",
             faqContent: "Text Suffices",
             comments: "instant, beneficiary, 42-78 hours",
@@ -1608,7 +1617,6 @@ export const faqData: FAQCategory[] = [
               "This may be due to:\n\n1. Temporary bank server issues\n2. An invalid UPI ID\n3. A closed or inactive bank account\n\nIf the **issue persists**, please try again or use a different UPI ID.",
             supportActionable: "Through In App Troubleshooting",
             faqContent: "Text Suffices",
-            deeplink: "https://www.myjar.app/",
           },
           {
             id: "gold-withdrawal-refund-time",
@@ -1624,9 +1632,9 @@ export const faqData: FAQCategory[] = [
           {
             id: "withdrawal-blocked",
             question:
-              "My withdrawal request is blocked. What should I do?",
+              "I am unable to withdraw. What should I do?",
             answer:
-              "We've detected unusual activity on your account and temporarily paused withdrawals to keep your savings safe.\n\nPlease write to us at **voc@changejar.in**, and our team will help you resolve this and guide you on the next steps.",
+              "We've detected unusual activity on your account and temporarily paused withdrawals to keep your savings safe.\n\nPlease tap **Contact Jar Support** or write to us at **voc@changejar.in**, and our team will help you resolve this and guide you on the next steps.",
             supportActionable: "Support Required",
             faqContent: "Text Suffices",
           },
@@ -1636,9 +1644,8 @@ export const faqData: FAQCategory[] = [
               "I want to withdraw to a different UPI ID, but I'm unable to add a new one. What should I do?",
             answer:
               "You may be unable to add a new UPI ID due to the following reasons:\n\n1. You have reached the limit of 5 UPI IDs\n2. The name on the new UPI ID does not match your primary UPI ID\n3. The UPI ID entered is invalid\n\nPlease check and try again with the correct details.",
-            supportActionable: "Through In App Troubleshooting",
-            faqContent: "GIF",
-            deeplink: "https://www.myjar.app/",
+            supportActionable: "Solved by FAQ",
+            faqContent: "Text Suffices",
             comments: "Add Related Topics",
           },
           {
@@ -1742,9 +1749,8 @@ export const faqData: FAQCategory[] = [
             question: "How can I win a Weekly Magic reward?",
             answer:
               "Join the weekly challenge and save daily to earn mystery cards. Collect all the cards for the week to unlock your reward.",
-            supportActionable: "In App Redirection",
+            supportActionable: "Solved by FAQ",
             faqContent: "Text Suffices",
-            deeplink: "https://www.myjar.app/",
           },
           {
             id: "check-weekly-magic",
@@ -1753,7 +1759,7 @@ export const faqData: FAQCategory[] = [
               "You can find your Weekly Magic reward in the **Transactions** tab. You can also check your rewards in the **Weekly Magic** section on the **home screen**.",
             supportActionable: "In App Redirection",
             faqContent: "Text Suffices",
-            deeplink: "https://www.myjar.app/",
+            deeplink: "https://dl.myjar.app/weeklyMagic",
           },
           {
             id: "weekly-magic-no-reward",
@@ -1831,7 +1837,7 @@ export const faqData: FAQCategory[] = [
               "To view your coupons:\n\n1. Open the Jar app\n2. Tap the **Profile icon** (top left)\n3. Scroll to **Rewards**\n4. Tap **Offers**\n\nYou'll see all your active coupons here.",
             supportActionable: "In App Redirection",
             faqContent: "Text Suffices",
-            deeplink: "https://www.myjar.app/",
+            deeplink: "https://dl.myjar.app/offerListPage",
           },
           {
             id: "use-coupons",
@@ -1868,8 +1874,9 @@ export const faqData: FAQCategory[] = [
             question: "Can I withdraw my winnings directly?",
             answer:
               "**No**, winnings **cannot** be withdrawn to your bank account. They can only be used for rewards through manual/instant/one time savings.",
-            supportActionable: "Solved by FAQ",
+            supportActionable: "In App Redirection",
             faqContent: "Text Suffices",
+            deeplink: "https://dl.myjar.app/jarWinningsScreen",
           },
           {
             id: "winnings-expiring",
@@ -1906,10 +1913,10 @@ export const faqData: FAQCategory[] = [
             question:
               "Can I update my name, age, email id or saved addresses?",
             answer:
-              "Yes, you can update your details from the app.\n\nTo update your profile:\n\n1. Open the Jar app\n2. Tap the **Profile Icon** (top left)\n3. Select your **Profile**\n4. **Choose** the detail you want to update\n5. Make the changes and tap **Save**",
+              "Yes, you can update your details from the app.\n\nTo update your profile:\n\n1. Open the Jar app\n2. Tap the **Profile icon** (top left)\n3. Select your **Profile**\n4. **Choose** the detail you want to update\n5. Make the changes and tap **Save**",
             supportActionable: "In App Redirection",
-            faqContent: "GIF",
-            deeplink: "https://www.myjar.app/",
+            faqContent: "Text Suffices",
+            deeplink: "https://dl.myjar.app/profile",
           },
         ],
       },
@@ -1924,7 +1931,7 @@ export const faqData: FAQCategory[] = [
               "To delete your account:\n\n1. Open the Jar app\n2. Tap the **Profile** icon\n3. Scroll down to **Jar Support**\n4. Select **Profile Settings**\n5. Tap **Account Deletion** and Tap **Delete Account**",
             supportActionable: "In App Redirection",
             faqContent: "Text Suffices",
-            deeplink: "https://www.myjar.app/",
+            deeplink: "https://dl.myjar.app/profile",
           },
           {
             id: "check-before-deleting",
@@ -2060,7 +2067,7 @@ export const faqData: FAQCategory[] = [
               "To add a nominee:\n\n1. Open the Jar app\n2. Tap the **Profile** icon (top left)\n3. Tap **Add a Nominee** below your registered mobile number\n\n**Note:** This option is visible only if you haven't added a nominee yet.",
             supportActionable: "In App Redirection",
             faqContent: "Text Suffices",
-            deeplink: "https://www.myjar.app/",
+            deeplink: "https://dl.myjar.app/addNomineeFlow",
           },
           {
             id: "see-nominee",
@@ -2531,7 +2538,7 @@ export const faqData: FAQCategory[] = [
             question:
               "Can I buy jwelery from nek without having Jar Savings?",
             answer:
-              "Yes. You can shop via the **Jar App**, Nek website, or by downloading the **Nek App** from the Google Play Store or Apple Store. Simply browse products, add to cart, enter your address, and place your order.",
+              "Yes. You can shop via the **Jar App**, **Nek** website, **Jar Website** or by downloading the **Nek App** from the Google Play Store or Apple Store. Simply browse products, add to cart, enter your address, and place your order.",
             supportActionable: "Solved by FAQ",
             faqContent: "Video",
           },
@@ -2601,7 +2608,7 @@ export const faqData: FAQCategory[] = [
             id: "how-orders-delivered",
             question: "How are Nek orders delivered?",
             answer:
-              "Your Nek order will be delivered to your doorstep with utmost care. We partner with **trusted courier services** like BlueDart, DTDC, and India Post etc. to ensure safe and secure delivery.\n\nYou can track your order in **real time**, and it will arrive within the **estimated delivery timeline**.",
+              "Your Nek order will be delivered to your doorstep with utmost care. We partner with **trusted courier services** like Delhivery, India Post etc to ensure safe and secure delivery.\n\nYou can track your order in **real time**, and it will arrive within the **estimated delivery timeline**.",
             supportActionable: "Solved by FAQ",
             faqContent: "Text Suffices",
           },
@@ -2609,33 +2616,31 @@ export const faqData: FAQCategory[] = [
             id: "track-order",
             question: "How can I track my order?",
             answer:
-              "To track your order:\n\n1. Go to Your Account\n2. Click on Orders\n3. Select the order you want to track\n\nYou will also receive regular updates via WhatsApp and SMS.\n\nYou can also, Tap on the **Track Order** button below to get redirected to the Order Tracking screen.",
-            supportActionable: "In App Redirection",
-            faqContent: "GIF",
-            deeplink: "https://www.myjar.app/",
+              "To track your order:\n\n1. Go to Your Account on Nek\n2. Click on Orders\n3. Select the order you want to track\n\nYou will also receive regular updates via WhatsApp and SMS.\n\nYou can also, Tap on the **Track Order** button below to get redirected to the Order Tracking screen.",
+            supportActionable: "Solved by FAQ",
+            faqContent: "Text Suffices",
           },
           {
             id: "cancel-order",
             question: "How can I cancel my order?",
             answer:
-              "To cancel your order:\n\n1. Go to Your Account\n2. Click on Orders\n3. Select the order\n4. Click on Cancel\n\n**Note:** Orders can only be cancelled within **2 hours** of placing the order.\n\nYou can also, Tap on the **Track Order** button below to get redirected to the Order Tracking screen, Select the order you wish to cancel. You will be able to see the Cancel option only if the cancellation window is still open.",
-            supportActionable: "In App Redirection",
-            faqContent: "GIF",
-            deeplink: "https://www.myjar.app/",
+              "To cancel your order:\n\n1. Go to Your Account on Nek\n2. Click on Orders\n3. Select the order\n4. Click on Cancel\n\n**Note:** Orders can only be cancelled within **2 hours** of placing the order.\n\nYou can also, Tap on the **Track Order** button below to get redirected to the Order Tracking screen, Select the order you wish to cancel. You will be able to see the Cancel option only if the cancellation window is still open.",
+            supportActionable: "Solved by FAQ",
+            faqContent: "Text Suffices",
           },
           {
             id: "when-cancel-order",
             question: "When can I cancel my order?",
             answer:
-              "You can cancel your order **within 2 hours** of purchase. After this period, cancellation is not allowed.",
-            supportActionable: "Solved by FAQ",
+              "You can cancel your order **within 2 hours** of purchase. After this period, cancellation is not allowed.\n\nIn case you need more help, tap **Contact Jar Support** or write to us at **voc@changejar.in**",
+            supportActionable: "Support Required",
             faqContent: "Text Suffices",
           },
           {
             id: "unable-cancel-order",
             question: "Why I am not able to cancel the order?",
             answer:
-              "If you're unable to cancel, it is likely because the **2 hour** cancellation window has **expired**.",
+              "If you're unable to cancel, it is likely because the **2 hour** cancellation window has **expired**. In case you need help, please tap **Contact Jar Support** or write to **voc@changejar.in**.",
             supportActionable: "Solved by FAQ",
             faqContent: "Text Suffices",
           },
@@ -2643,9 +2648,9 @@ export const faqData: FAQCategory[] = [
             id: "return-order",
             question: "How can I return my order?",
             answer:
-              "We offer a **3-day** return policy for select products only. There is **no return avaible** on **gold coins**. To initiate a return, please contact our support team and raise a request.",
+              "We offer a **3-day** return policy for select products only. There is **no return avaible** on **gold coins**. To initiate a return, please tap **Contact Jar Support** or write to **voc@changejar.in**.",
             supportActionable: "Support Required",
-            faqContent: "GIF",
+            faqContent: "Text Suffices",
           },
           {
             id: "order-shows-delivered",
@@ -2660,6 +2665,14 @@ export const faqData: FAQCategory[] = [
             question: "Why is my order delayed?",
             answer:
               "Delays may occur due to **high order volumes**, **weather conditions**, or **courier issues** beyond our control.\n\nWe recommend **checking** the **tracking link** shared via **SMS** or **email** for the **latest updates**. If your order is **delayed beyond** the expected delivery timeline, please contact **Customer Support** for further assistance.",
+            supportActionable: "Support Required",
+            faqContent: "Text Suffices",
+          },
+          {
+            id: "unrecognized-delivery-address",
+            question: "I don't recognize the delivery address on my order and the cancellation window has expired. What should I do?",
+            answer:
+              "If you do not recognize the delivery address and the cancellation window has expired, please tap **Contact Jar Support** immediately or write to us at **voc@changejar.in**.\n\nTreat this as a potential security concern, do not share OTPs and review recent activity if needed. Our team will investigate and guide you on the next steps.",
             supportActionable: "Support Required",
             faqContent: "Text Suffices",
           },
@@ -2693,7 +2706,7 @@ export const faqData: FAQCategory[] = [
             answer:
               "To use your Jar savings for a purchase:\n\n1. Log in to the **Jar app**\n2. Tap on **Withdraw** from your Jar vault\n3. Select **24K Standard Gold Coins** (for gold) or **Exclusive Silver Jewellery**\n4. You will be redirected to **Nek**\n5. Add your chosen products to the **cart** and checkout using **Jar savings**\n\n**Note:** A **minimum** of **0.1 gm** of **Jar savings** is required to access this option\n\nIf you face any issues, please contact Customer Support for assistance.",
             supportActionable: "Support Required",
-            faqContent: "GIF",
+            faqContent: "Text Suffices",
           },
         ],
       },

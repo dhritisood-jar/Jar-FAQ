@@ -22,10 +22,10 @@ export default function TopIssues() {
           <Link
             key={i}
             href={`/category/${faq.categoryId}/${faq.questionId}`}
-            className="flex items-center justify-between p-4 rounded-2xl bg-white border border-gray-100 hover:border-violet-200 hover:shadow-sm transition-all group"
+            className="flex items-center justify-between p-4 rounded-2xl bg-white border border-gray-100 hover:border-gray-200 hover:shadow-sm transition-all group"
           >
             <div className="flex items-start gap-3 flex-1 min-w-0">
-              <span className="text-xs font-bold px-2 py-1 rounded-lg flex-shrink-0 bg-violet-100 text-violet-600">
+              <span className="text-xs font-bold px-2 py-1 rounded-lg flex-shrink-0" style={{ backgroundColor: "#6C849D0D", color: "#6C849D" }}>
                 {i + 1}
               </span>
               <p className="text-sm font-medium text-gray-800 line-clamp-2 min-w-0">{title}</p>
@@ -37,7 +37,7 @@ export default function TopIssues() {
       {topFAQs.length > 3 && (
         <button
           onClick={() => setShowAll(!showAll)}
-          className="text-sm font-medium text-violet-600 hover:text-violet-700 transition-colors pt-1 w-full text-center"
+          className="text-sm font-medium transition-colors pt-1 w-full text-center" style={{ color: "#6C849D" }}
         >
           {showAll ? t.showLess : t.viewMore}
         </button>
